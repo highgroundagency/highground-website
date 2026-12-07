@@ -221,15 +221,29 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;bo
 .foot .atc:hover{background:#255733}
 .g{color:var(--muted);font-size:13.5px;text-align:center;margin-top:8px}
 .hl{outline:4px solid #E8641A;outline-offset:-4px;border-radius:6px;transition:outline-color .3s}
+
+/* shared chrome (same on every mock-up page) */
+.concept{background:#fff6dd;border-bottom:1px solid #f1dfae;color:#6b4e12;font-size:12px;text-align:center;padding:5px 10px}
+.bar{background:#4b403a;color:#fff;text-align:center;font:700 12px/1.3 'Assistant',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px}
+.bar b{color:#f6d79b}
+header#top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 18px;border-bottom:1px solid #e3d8c4;background:#fff;position:sticky;top:0;z-index:30;min-height:0}
+header#top img{height:44px;width:auto}
+header#top nav{display:flex;gap:20px;font:700 15px 'Assistant',sans-serif;align-items:center}
+header#top nav a{text-decoration:none;color:#2b1e18;white-space:nowrap}
+header#top nav{display:flex!important}
+header#top nav a:hover,header#top nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:980px){header#top nav{order:3;width:100%;overflow-x:auto;gap:18px;padding:4px 0 6px;scrollbar-width:none}}
+footer#foot{background:#4b403a;color:#e9dcc8;padding:36px 18px;text-align:center;font-size:14px}
+footer#foot .soc{display:flex;gap:12px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
+footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.1);text-decoration:none;font-weight:700;color:#fff}
 </style>
 </head>
 <body>
-<div class="concept">Concept by High Ground Agency · real photos, prices and reviews from organicsuntamed.com</div>
-<div class="bar">Made by hand in Soquel, CA · <b>2-packs ship free</b> · Full refund if you don't love it</div>
-<header>
+<div class="concept">Manuka product page · mock-up by High Ground Agency · not live</div>
+<div class="bar">Free shipping over $40 · <b>Full refund, no questions asked</b></div>
+<header id="top">
   <a href="index.html" aria-label="Untamed Organics home"><img src="logo.png" alt="Untamed Organics" width="150" height="80"></a>
-  <nav><a href="index.html">Home</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
-  <button class="cartbtn" id="openCart" aria-label="Open cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="count">0</i></button>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html#tallow-balms">Tallow Balms</a><a href="shop.html#oils">Organic Oils</a><a href="shop.html#hair-care">Hair Care</a><a href="shop.html">Shop All</a><a href="index.html#story">Our Story</a><a href="private-label.html">Private Label</a></nav><button class="cartbtn" id="openCart" aria-label="Open cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="count">0</i></button>
 </header>
 
 <main class="wrap">
@@ -368,8 +382,8 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;bo
   <div class="final"><h2>Ready to feed your skin?</h2><button class="atc" data-atc="2">Add 2 jars · $39.08 · ships free</button><p class="g">Full refund if you don't love it · Made by hand in Soquel, CA</p></div>
 </div></section>
 
-<footer>
-  <div class="soc"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Facebook</a></div>
+<footer id="foot">
+  <div class="soc"><a href="shop.html">Shop all</a><a href="index.html#story">Our story</a><a href="private-label.html">Private label</a><a href="https://www.instagram.com/organicsuntamed/">Instagram</a><a href="https://www.facebook.com/351597561378119">Facebook</a></div>
   Untamed Organics · Soquel, California · support@organicsuntamed.com
 </footer>
 
@@ -386,7 +400,7 @@ footer .soc a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;bo
   <div id="lines"></div>
   <div class="upsell"><span>Add a <b>Tallow Lip Balm 4-pack</b> for $11.99</span><button id="addLip">Add</button></div>
   <div class="drev">★★★★★ “<b>It works!! is all I can say.</b>” — Craig B.</div>
-  <div class="foot"><div class="row"><span>Total</span><span id="total">$0.00</span></div><a class="atc" href="https://organicsuntamed.com/products/tallow-manuka-black-seed-frankincense-skin-balm" target="_blank" rel="noopener">Checkout securely</a><p class="g">Full refund if you don't love it · Concept: checkout opens his live store.</p></div>
+  <div class="foot"><div class="row"><span>Total</span><span id="total">$0.00</span></div><a class="atc" href="#" onclick="this.textContent='Mock-up: checkout isn\'t hooked up yet';return false">Checkout securely</a><p class="g">Full refund if you don't love it · Concept: checkout opens his live store.</p></div>
 </aside>
 
 <script>

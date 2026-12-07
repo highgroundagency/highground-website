@@ -176,16 +176,40 @@ footer .base{margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid rgb
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
 @media (prefers-reduced-motion:no-preference){.hero-copy{animation:rise .5s ease-out both}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* shared chrome (same on every mock-up page) */
+.concept{background:#fff6dd;border-bottom:1px solid #f1dfae;color:#6b4e12;font-size:12px;text-align:center;padding:5px 10px}
+.bar{background:#4b403a;color:#fff;text-align:center;font:700 12px/1.3 'Assistant',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px}
+.bar b{color:#f6d79b}
+header#top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 18px;border-bottom:1px solid #e3d8c4;background:#fff;position:sticky;top:0;z-index:30;min-height:0}
+header#top img{height:44px;width:auto}
+header#top nav{display:flex;gap:20px;font:700 15px 'Assistant',sans-serif;align-items:center}
+header#top nav a{text-decoration:none;color:#2b1e18;white-space:nowrap}
+header#top nav a:hover,header#top nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:980px){header#top nav{order:3;width:100%;overflow-x:auto;gap:18px;padding:4px 0 6px;scrollbar-width:none}}
+footer#foot{background:#4b403a;color:#e9dcc8;padding:36px 18px;text-align:center;font-size:14px}
+footer#foot .soc{display:flex;gap:12px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
+footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.1);text-decoration:none;font-weight:700;color:#fff}
+
+body{background:#fff}
+.btn{border-radius:14px}
+.cats{padding:28px 0 0}
+.catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.catgrid a{position:relative;display:block;border-radius:14px;overflow:hidden;text-decoration:none}
+.catgrid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+header#top nav a{display:inline!important}
+.catgrid b{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;color:#fff;font:600 19px 'Spectral',Georgia,serif;background:linear-gradient(transparent,rgba(43,30,24,.85))}
+@media (max-width:700px){.catgrid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="mock">Homepage mock-up for DiMarco, by High Ground Agency. Not live.</div>
-<div class="ship">2 jars ship free · Satisfaction guaranteed</div>
-<header id="hdr"><div class="wrap">
-  <a href="#hero" aria-label="Untamed Organics home"><img src="logo.png" alt="Untamed Organics" width="150" height="80"></a>
-  <nav aria-label="Main"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#reviews">Reviews</a><a class="btn" href="balm.html">Get the 2-pack</a></nav>
-</div></header>
+<div class="concept">Homepage · mock-up by High Ground Agency · not live</div>
+<div class="bar">Free shipping over $40 · <b>Full refund, no questions asked</b></div>
+<header id="top">
+  <a href="index.html" aria-label="Untamed Organics home"><img src="logo.png" alt="Untamed Organics" width="150" height="80"></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html#tallow-balms">Tallow Balms</a><a href="shop.html#oils">Organic Oils</a><a href="shop.html#hair-care">Hair Care</a><a href="shop.html">Shop All</a><a href="index.html#story">Our Story</a><a href="private-label.html">Private Label</a></nav>
+</header>
 
 <main id="main">
 
@@ -205,20 +229,22 @@ footer .base{margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid rgb
   </div>
 </section>
 
+<section class="cats" aria-label="Shop by type"><div class="wrap"><div class="catgrid"><a href="shop.html#tallow-balms"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Final_90f01ff4-4f01-4e0b-a4f5-71062fe81044.png?width=500" alt="" loading="lazy" width="500" height="500"><b>Tallow Balms</b></a><a href="shop.html#oils"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Edit_1b797179-ea73-44d9-9af0-5adf06aeefea.png?width=500" alt="" loading="lazy" width="500" height="500"><b>Organic Oils</b></a><a href="shop.html#hair-care"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_3.32.39_PM.png?width=500" alt="" loading="lazy" width="500" height="500"><b>Hair Care</b></a><a href="shop.html"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_5dc45c1e-7af0-4639-bf65-e748c6b85ac7.png?width=500" alt="" loading="lazy" width="500" height="500"><b>Shop All</b></a></div></div></section>
+
 <section class="shop" id="shop" aria-labelledby="shopH"><div class="wrap">
-  <div class="head"><h2 id="shopH">Shop the balms</h2><a class="all" href="https://organicsuntamed.com/collections/tallow-balms">See all balms</a></div>
+  <div class="head"><h2 id="shopH">Shop the balms</h2><a class="all" href="shop.html#balms">See all balms</a></div>
   <div class="grid">
     <a class="card" href="balm.html"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow-Manuka-Black-Seed-1080x1080.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow, Manuka, Black Seed &amp; Frankincense</b><small><span class="stars" aria-hidden="true">★★★★★</span> 18 reviews</small><small class="price">$22.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/tallow-castor-frankincense-skin-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_0be99123-627d-4f4f-a23b-e2edc12d9186.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow, Castor &amp; Frankincense</b><small><span class="stars" aria-hidden="true">★★★★★</span> 43 reviews</small><small class="price">$17.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/tallow-honey-skin-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_62e25e11-eaf6-4f2b-b9c2-b52bb4cbb584.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow &amp; Honey</b><small><span class="stars" aria-hidden="true">★★★★★</span> 24 reviews</small><small class="price">$14.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/100-grass-fed-grass-finished-tallow-skin-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_9e9293af-9432-42e5-9836-9051b5092644.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Pure Tallow</b><small><span class="stars" aria-hidden="true">★★★★★</span> 17 reviews</small><small class="price">$13.99</small></a>
+    <a class="card" href="castor.html"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_0be99123-627d-4f4f-a23b-e2edc12d9186.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow, Castor &amp; Frankincense</b><small><span class="stars" aria-hidden="true">★★★★★</span> 43 reviews</small><small class="price">$17.99</small></a>
+    <a class="card" href="product.html?p=tallow-honey-skin-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_62e25e11-eaf6-4f2b-b9c2-b52bb4cbb584.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow &amp; Honey</b><small><span class="stars" aria-hidden="true">★★★★★</span> 24 reviews</small><small class="price">$14.99</small></a>
+    <a class="card" href="product.html?p=100-grass-fed-grass-finished-tallow-skin-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_9e9293af-9432-42e5-9836-9051b5092644.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Pure Tallow</b><small><span class="stars" aria-hidden="true">★★★★★</span> 17 reviews</small><small class="price">$13.99</small></a>
   </div>
   <h3>More from Untamed</h3>
   <div class="grid">
-    <a class="card" href="https://organicsuntamed.com/products/100-grass-fed-grass-finished-lip-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ee7865a5-c0da-47af-a611-f0390ea26122.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Lip Balm, 4-pack</b><small class="price">$11.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/tallow-beeswax-candle"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_5dc45c1e-7af0-4639-bf65-e748c6b85ac7.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow + Beeswax Candle</b><small class="price">$24.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/tallow-solid-cologne"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ac0e84ea-3a0b-409a-a435-d0ef3a19f282.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Solid Cologne</b><small class="price">$23.99</small></a>
-    <a class="card" href="https://organicsuntamed.com/products/tallow-pomade"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_3.32.39_PM.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Hair Clay Pomade</b><small class="price">$21.99</small></a>
+    <a class="card" href="product.html?p=100-grass-fed-grass-finished-lip-balm"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ee7865a5-c0da-47af-a611-f0390ea26122.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Lip Balm, 4-pack</b><small class="price">$11.99</small></a>
+    <a class="card" href="product.html?p=tallow-beeswax-candle"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_5dc45c1e-7af0-4639-bf65-e748c6b85ac7.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow + Beeswax Candle</b><small class="price">$24.99</small></a>
+    <a class="card" href="product.html?p=tallow-solid-cologne"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ac0e84ea-3a0b-409a-a435-d0ef3a19f282.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Solid Cologne</b><small class="price">$23.99</small></a>
+    <a class="card" href="product.html?p=tallow-pomade"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_3.32.39_PM.png?width=500" alt="" loading="lazy" width="500" height="500"></div><b>Tallow Hair Clay Pomade</b><small class="price">$21.99</small></a>
   </div>
 </div></section>
 
@@ -274,13 +300,10 @@ footer .base{margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid rgb
 </div></section>
 </main>
 
-<footer id="social"><div class="wrap">
-  <div class="cols">
-    <nav aria-label="Footer"><a href="https://organicsuntamed.com/pages/our-story">Our story</a><a href="https://organicsuntamed.com/pages/ethical-sourcing-every-step-of-the-wa">Sourcing</a><a href="https://organicsuntamed.com/policies/shipping-policy">Shipping</a><a href="https://organicsuntamed.com/pages/private-label-tallow">Wholesale</a><a href="https://organicsuntamed.com/pages/contact">Contact</a></nav><nav aria-label="Social"><a href="https://www.instagram.com/organicsuntamed/">Instagram</a><a href="https://www.facebook.com/351597561378119">Facebook</a></nav>
-    
-  </div>
-  <p class="base">Untamed Organics · Soquel, California · support@organicsuntamed.com</p>
-</div></footer>
+<footer id="foot">
+  <div class="soc"><a href="shop.html">Shop all</a><a href="index.html#story">Our story</a><a href="private-label.html">Private label</a><a href="https://www.instagram.com/organicsuntamed/">Instagram</a><a href="https://www.facebook.com/351597561378119">Facebook</a></div>
+  Untamed Organics · Soquel, California · support@organicsuntamed.com
+</footer>
 
 
 
