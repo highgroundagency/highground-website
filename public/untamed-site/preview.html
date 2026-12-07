@@ -20,7 +20,7 @@ a{color:inherit}
 .eyebrow{font:800 12px/1.4 'Assistant';letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 section{padding:56px 0}
 .top{background:var(--ink);color:#fff;padding:40px 0 36px}
-.top img{height:56px;width:auto;background:#fff;border-radius:10px;padding:4px 8px;margin-bottom:20px}
+.top img{height:56px;width:auto;margin-bottom:20px}
 .top h1{font-size:clamp(30px,4.6vw,52px);margin:8px 0 12px}
 .top p{color:#f4ebdd;max-width:620px}
 .top .eyebrow{color:#d9bd8c}
@@ -50,6 +50,16 @@ h2{font-size:clamp(26px,3.4vw,40px);margin:6px 0 10px}
   .bezel{width:100%;height:76svh;padding:6px;border-radius:40px}
   .screen,.screen iframe{width:100%;height:100%;border-radius:34px}
 }
+
+
+/* Phone / Computer switch */
+.view-switch{display:flex;justify-content:center;gap:8px;margin:20px 0 0}
+.view-switch button{min-height:48px;padding:0 28px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:800 16px 'Assistant';cursor:pointer}
+.view-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.phones.desktop #ph-today{display:none}
+.phones.desktop .bezel{width:100%;max-width:1120px;height:720px;padding:0;border-radius:14px;border:1px solid var(--line);background:#fff}
+.phones.desktop .screen,.phones.desktop .screen iframe{width:100%;height:100%;border-radius:14px}
+.phones.desktop #ph-new{width:100%}
 
 /* Photo spots */
 .spots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:28px}
@@ -90,7 +100,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:15px}
 <body>
 
 <div class="top"><div class="wrap">
-  <img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Untitled_design_6.png?width=300" alt="Untamed Organics" width="150" height="80">
+  <img src="logo-cream.png" alt="Untamed Organics" width="150" height="80">
   <p class="eyebrow">For DiMarco · from High Ground Agency</p>
   <h1>Your homepage, before and after</h1>
   <p>Scroll both phones. The new one is live, so you can tap around in it. Below that, every photo spot on the new page, with the shot we'd take for it in December.</p>
@@ -104,7 +114,11 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:15px}
     <button role="tab" id="tab-new" aria-controls="ph-new" aria-selected="true">New</button>
     <button role="tab" id="tab-today" aria-controls="ph-today" aria-selected="false">Today</button>
   </div>
-  <div class="phones">
+  <div class="view-switch" role="group" aria-label="Choose phone or computer view">
+    <button id="v-phone" aria-pressed="true">Phone</button>
+    <button id="v-desk" aria-pressed="false">Computer</button>
+  </div>
+  <div class="phones" id="phones">
     <div class="phone" id="ph-today" role="tabpanel" aria-labelledby="tab-today">
       <h3>Today</h3>
       <div class="bezel"><div class="screen scroll" tabindex="0" aria-label="Your homepage today, scrollable screenshot"><img src="../untamed/today-home-phone.jpg" alt="organicsuntamed.com today on an iPhone, full length, with the sign-up pop-up that shows on arrival" width="780" height="12422" loading="lazy"></div></div>
@@ -256,6 +270,10 @@ document.querySelectorAll('.spot').forEach(spot => {
   btn('prev', '‹', 'Previous photo', -1); btn('next', '›', 'Next photo', 1);
   show(0);
 });
+// Phone / Computer view of the new page.
+const phones = document.getElementById('phones'), vp = document.getElementById('v-phone'), vd = document.getElementById('v-desk');
+const setView = d => { phones.classList.toggle('desktop', d); vd.setAttribute('aria-pressed', d); vp.setAttribute('aria-pressed', !d); };
+vp.onclick = () => setView(false); vd.onclick = () => setView(true);
 // Today / New tabs on small screens.
 const tabs = [...document.querySelectorAll('[role=tab]')];
 const pick = t => tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).hidden = !on && matchMedia('(max-width:900px)').matches; });
