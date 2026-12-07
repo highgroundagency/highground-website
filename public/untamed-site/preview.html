@@ -52,6 +52,25 @@ h2{font-size:clamp(26px,3.4vw,40px);margin:6px 0 10px}
 }
 
 
+
+/* Now vs instead */
+.pspots{display:grid;gap:22px;margin-top:28px}
+.pspot{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px 18px}
+.pspot header h3{font-size:22px}
+.pspot header p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.pair{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:760px){.pair{grid-template-columns:1fr 1fr}}
+.pair figure{margin:0}
+.pair img,.pair .none{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--wheat)}
+.pair .none{display:grid;place-items:center;color:var(--muted);font-weight:700;border:2px dashed #c9b48f}
+.pair figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+.instead{background:var(--wheat);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.instead p{font-size:17px}
+.instead .when{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:auto}
+.chip{display:inline-block;font:800 11px/1 'Assistant';letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px;margin-right:8px;vertical-align:2px}
+.chip.now{background:#e9e1d2;color:var(--deep)}
+.chip.shoot{background:var(--ink);color:#fff;align-self:flex-start}
+
 /* Phone / Computer switch */
 .view-switch{display:flex;justify-content:center;gap:8px;margin:20px 0 0}
 .view-switch button{min-height:48px;padding:0 28px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:800 16px 'Assistant';cursor:pointer}
@@ -136,84 +155,65 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:15px}
 
 <section id="photos" style="padding-top:8px"><div class="wrap">
   <p class="eyebrow">Photos</p>
-  <h2>What's there now, and what we'd shoot</h2>
-  <p class="lede">Tap the arrows on each spot. "Now" is the photo on the page today. "Shoot" is a sketch of the shot we'd take instead. Sketches show the framing only; the real photos come from the December shoot.</p>
-
-  <div class="spots">
-
-    <article class="spot">
+  <h2>What's there now, and the photo we'd take instead</h2>
+  <p class="lede">Each spot on the new page: the photo there today, and the real photo we plan to take. The new photos come from the Dec 14 shoot and next week's filming day.</p>
+  <div class="pspots">
+    <article class="pspot">
       <header><h3>Top of the page</h3><p>The first thing people see</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="Your jar on the rail at the ranch. Strong photo, but it's one jar. The offer is two."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow-Manuka-Black-Seed-1080x1080.png?width=900" alt="One jar of the Manuka balm on a wood rail at the ranch"></div>
-        <div class="frame" data-kind="shoot" data-cap="Two jars side by side on the same rail, late-afternoon sun from one side, one lid off. Camera at rail height, looking slightly up." hidden><img src="shots/01-hero-two-jars.png" alt="Sketch: two jars side by side on the ranch rail" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Two jars on the ranch rail, one lid off</span></div></div>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow-Manuka-Black-Seed-1080x1080.png?width=900" alt="One jar of the Manuka balm on a wood rail" loading="lazy"><figcaption><span class="chip now">Now</span>One jar on a rail. It looks good, but it appears to be a made-up (AI) image, not a real photo, and it shows one jar while the offer is two.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>A real photo: two jars side by side on a ranch rail, late-afternoon sun from one side, one lid off. Camera at rail height, looking slightly up.</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>"One to keep. One to give."</h3><p>The offer section. No photo here today.</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="No photo here today. Just the price cards."><div class="ph" style="display:grid"><span><b>No photo today</b>Price cards only</span></div></div>
-        <div class="frame" data-kind="shoot" data-cap="Straight down from above: two closed jars and one open jar, lid beside it, on linen over wood, soft window light. Room on one side for words." hidden><img src="shots/02-offer-flat-lay.png" alt="Sketch: flat lay of three jars from above" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Flat lay from above, two jars and one open</span></div></div>
+    <article class="pspot">
+      <header><h3>“One to keep. One to give.”</h3><p>The 2-pack section</p></header>
+      <div class="pair">
+        <figure class="now"><div class="none">No photo today</div><figcaption><span class="chip now">Now</span>No photo here today. Just the price cards.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>From straight above: two closed jars and one open jar, lid beside it, on linen over wood. Room on one side for words. (This section may move to the product page, as you said on the call.)</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>What's in the jar</h3><p>The ingredients section. No photo here today.</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="No photo here today. Just the four ingredient boxes."><div class="ph" style="display:grid"><span><b>No photo today</b>Ingredient boxes only</span></div></div>
-        <div class="frame" data-kind="shoot" data-cap="Close-up: a fingertip lifting a small scoop of balm, the open jar soft behind it, daylight. Shows the texture." hidden><img src="shots/03-fingertip-scoop.png" alt="Sketch: fingertip with a scoop of balm" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Fingertip with a scoop of balm</span></div></div>
-        <div class="frame" data-kind="shoot" data-cap="Hands only, seen from your own eyes: rubbing balm into the back of one hand outdoors in sun, jar in the other hand. Shoot it tall." hidden><img src="shots/04-back-of-hand.png" alt="Sketch: rubbing balm into the back of a hand" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Rubbing balm into the back of a hand</span></div></div>
+    <article class="pspot">
+      <header><h3>What's in the jar</h3><p>The ingredients section</p></header>
+      <div class="pair">
+        <figure class="now"><div class="none">No photo today</div><figcaption><span class="chip now">Now</span>No photo here today. Just the ingredient boxes.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>Close-up: a fingertip lifting a small scoop of balm, the open jar soft behind it, in daylight. It shows the texture. Backup: hands only, rubbing balm into the back of a hand outside.</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>"Raised on a ranch."</h3><p>Your story, part one</p></header>
-      <div class="view">
-        <div class="frame" data-kind="keep" data-cap="You and the highland cow. Keep this one. It's real and nobody else has it."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-16_at_8.54.47_PM.png?width=900" alt="DiMarco reaching up to a highland cow on the ranch"></div>
-        <div class="frame" data-kind="shoot" data-cap="An extra for this spot: a wide of the ranch at golden hour, fence line leading in, you small in the frame walking away." hidden><img src="shots/05-ranch-wide.png" alt="Sketch: wide shot of the ranch at golden hour" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Wide of the ranch at golden hour</span></div></div>
+    <article class="pspot">
+      <header><h3>“Raised on a ranch.”</h3><p>Your story, part one</p></header>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-16_at_8.54.47_PM.png?width=900" alt="DiMarco reaching up to a highland cow on the ranch" loading="lazy"><figcaption><span class="chip now">Now</span>You and the highland cow. Keep this one. It's real and nobody else has it.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>Keep it. Extra if there's time: a wide of the ranch at golden hour, fence line leading in, you small in the frame walking away.</p><p class="when">Photo day, Dec 14 (extra)</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>"Then the labels got long."</h3><p>Your story, part two</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="You with the whole line. Good, but the jars are tiny at phone size."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-21_at_11.07.39_AM.png?width=900" alt="DiMarco kneeling beside the full product line at the ranch"></div>
-        <div class="frame" data-kind="shoot" data-cap="Waist up, holding the jar at chest height with the label to camera, looking at the lens. Camera at chest height, hills behind." hidden><img src="shots/06-portrait-with-jar.png" alt="Sketch: waist-up portrait holding the jar" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Waist-up portrait with the jar</span></div></div>
+    <article class="pspot">
+      <header><h3>“Then the labels got long.”</h3><p>Your story, part two</p></header>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-21_at_11.07.39_AM.png?width=900" alt="DiMarco kneeling beside the full product line" loading="lazy"><figcaption><span class="chip now">Now</span>You with the whole line. Good, but the jars are tiny on a phone.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>Waist up, holding the jar at chest height with the label to camera, looking at the lens, hills behind.</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>"Small batches."</h3><p>How it's made</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="Tallow being cut by hand. Real, but it doesn't show your jars."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_4708244d-0ce4-4a97-9c44-48c920cbf2ac.png?width=900" alt="A block of tallow being cut by hand"></div>
-        <div class="frame" data-kind="shoot" data-cap="In the Soquel pour room: close on your hands pouring warm balm into a row of open amber jars. Indoors, not at the ranch, since the tallow comes from Illinois." hidden><img src="shots/07-hand-pour.png" alt="Sketch: hands pouring balm into a row of jars" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>Hand-pouring into a row of jars</span></div></div>
+    <article class="pspot">
+      <header><h3>“Small batches.”</h3><p>How it's made</p></header>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_4708244d-0ce4-4a97-9c44-48c920cbf2ac.png?width=900" alt="A block of tallow being cut by hand" loading="lazy"><figcaption><span class="chip now">Now</span>Tallow being cut by hand. Real, but it doesn't show your jars.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>In your Soquel production room: close on your hands pouring warm balm into a row of open jars. Shot indoors there, not at the ranch, since the tallow comes from a family farm in Illinois.</p><p class="when">Filming day, next week</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
+    <article class="pspot">
       <header><h3>The last photo</h3><p>Right above the final button</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="The full line on a shelf. Nice, but it sells everything at once."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_03f2e9dd-7d67-4302-8bf4-cc2406f447bc.png?width=900" alt="The full Untamed Organics line on a shelf"></div>
-        <div class="frame" data-kind="shoot" data-cap="For December: two people's hands passing a small wrapped gift, two jars peeking out, warm indoor light." hidden><img src="shots/08-gift-handoff.png" alt="Sketch: two hands passing a wrapped gift with two jars" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>A gift of two jars changing hands</span></div></div>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_03f2e9dd-7d67-4302-8bf4-cc2406f447bc.png?width=900" alt="The full Untamed Organics line on a shelf" loading="lazy"><figcaption><span class="chip now">Now</span>The full line on a shelf. Nice, but it sells everything at once.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>Until your Christmas cutoff: two people's hands passing a small wrapped gift with two jars peeking out. After it: the same two jars, unwrapped, side by side.</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
-    <article class="spot">
-      <header><h3>Product page, main photo</h3><p>Next up after the homepage</p></header>
-      <div class="view">
-        <div class="frame" data-kind="now" data-cap="Today your product photos mostly have words printed on them. Ads and catalogs work better with a clean one."><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_403882ff-c07b-49e1-89de-d61f68232d91.png?width=900" alt="Product image with ingredient text printed on it"></div>
-        <div class="frame" data-kind="shoot" data-cap="The jar alone, label straight to camera, plain white background, soft even light. No words on the photo. This one photo feeds most of the ads." hidden><img src="shots/09-clean-jar-white.png" alt="Sketch: the jar alone on a white background" onerror="this.parentNode.classList.add('missing')"><div class="ph"><span><b>Sketch coming</b>The jar alone on plain white</span></div></div>
+    <article class="pspot">
+      <header><h3>Product page, main photo</h3><p>The Manuka page, and what Meta's product ads pull</p></header>
+      <div class="pair">
+        <figure class="now"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_403882ff-c07b-49e1-89de-d61f68232d91.png?width=900" alt="Product image with ingredient text printed on it" loading="lazy"><figcaption><span class="chip now">Now</span>Your product photos mostly have words printed on them.</figcaption></figure>
+        <div class="instead"><span class="chip shoot">Instead</span><p>The jar alone, label straight to camera, plain white background, soft even light, no words. Meta's product ads pull this photo. Later we test it against a flat lay and a real-life shot.</p><p class="when">Photo day, Dec 14</p></div>
       </div>
-      <p class="cap" aria-live="polite"></p>
     </article>
-
   </div>
 </div></section>
 
@@ -249,27 +249,9 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:15px}
   </div>
 </div></section>
 
-<footer><div class="wrap">Made for DiMarco Del Curto by High Ground Agency. Sketches are planning drawings, not photos.</div></footer>
+<footer><div class="wrap">Made for DiMarco Del Curto by High Ground Agency.</div></footer>
 
 <script>
-// Arrows on each photo spot.
-document.querySelectorAll('.spot').forEach(spot => {
-  const frames = [...spot.querySelectorAll('.frame')], cap = spot.querySelector('.cap'), view = spot.querySelector('.view');
-  const label = { now: 'Now', keep: 'Now · keep', shoot: 'Shoot' };
-  let i = 0;
-  const show = n => {
-    i = (n + frames.length) % frames.length;
-    frames.forEach((f, k) => f.hidden = k !== i);
-    const f = frames[i];
-    cap.innerHTML = '<span class="chip ' + f.dataset.kind + '">' + label[f.dataset.kind] + '</span>';
-    cap.append(f.dataset.cap);
-    count.textContent = (i + 1) + ' / ' + frames.length;
-  };
-  const btn = (cls, text, aria, d) => { const b = document.createElement('button'); b.className = 'arrow ' + cls; b.textContent = text; b.setAttribute('aria-label', aria); b.onclick = () => show(i + d); view.append(b); };
-  const count = document.createElement('span'); count.className = 'count'; view.append(count);
-  btn('prev', '‹', 'Previous photo', -1); btn('next', '›', 'Next photo', 1);
-  show(0);
-});
 // Phone / Computer view of the new page.
 const phones = document.getElementById('phones'), vp = document.getElementById('v-phone'), vd = document.getElementById('v-desk');
 const setView = d => { phones.classList.toggle('desktop', d); vd.setAttribute('aria-pressed', d); vp.setAttribute('aria-pressed', !d); };
