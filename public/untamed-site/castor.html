@@ -472,6 +472,8 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   $('#scrim').addEventListener('click', () => open(false));
   addEventListener('keydown', e => { if (e.key === 'Escape') open(false); });
   drawCart(); render();
+  // "Buy now" on a product card lands here with #buy: add one and open the cart
+  if (location.hash === '#buy') { choose(1); addBalm(); }
   console.assert(money(17.99 * 3) === '$53.97', 'three-jar math');
 
   // Sticky buy bar: always on phones, after the main button scrolls away on desktop
@@ -495,6 +497,6 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   });
 })();
 </script>
-<script src="motion.js"></script>
+<script src="motion.js?v=2"></script>
 </body>
 </html>

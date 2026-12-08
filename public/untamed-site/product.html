@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Product · Untamed Organics (mock-up)</title>
+<title>Untamed Organics (mock-up)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -90,6 +90,8 @@ header nav a{text-decoration:none}
 .atc.light{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 .guar{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--ink)}
 .guar svg{flex:none}
+.follow{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+.follow a{font-weight:700;color:var(--ink)}
 @media (max-width:820px){.buy{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:10px}.gal{position:static}.info{gap:10px}.slides img{aspect-ratio:1/1}.quote,.facts{display:none}.offerflag{padding:8px 12px;font-size:13px}.offerflag b{font-size:14px}body{padding-bottom:78px}header img{height:36px}}
 
 /* ---- Sections ---- */
@@ -155,7 +157,9 @@ section.s.paper{background:var(--paper)}
 .revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
 .rev{padding:20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
 .rev span{color:var(--gold);letter-spacing:2px}
-.rev h3{font-size:18px;margin:6px 0}
+.rev h3{font:800 13.5px/1.3 'Assistant',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.rev p{font:500 18px/1.4 'Spectral',Georgia,serif;color:var(--ink) !important;margin-top:6px}
+.science{margin-top:0 !important}
 .rev p{color:var(--muted);font-size:15.5px}
 .rev small{display:block;margin-top:10px;font-weight:700}
 .rev small em{font-style:normal;color:var(--green);font-weight:700;margin-left:6px}
@@ -230,30 +234,22 @@ header#top{display:flex;align-items:center;justify-content:space-between;gap:16p
 header#top img{height:44px;width:auto}
 header#top nav{display:flex;gap:20px;font:700 15px 'Assistant',sans-serif;align-items:center}
 header#top nav a{text-decoration:none;color:#2b1e18;white-space:nowrap}
+header#top nav{display:flex!important}
 header#top nav a:hover,header#top nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:980px){header#top nav{order:3;width:100%;overflow-x:auto;gap:18px;padding:4px 0 6px;scrollbar-width:none}}
 footer#foot{background:#4b403a;color:#e9dcc8;padding:36px 18px;text-align:center;font-size:14px}
 footer#foot .soc{display:flex;gap:12px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
 footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.1);text-decoration:none;font-weight:700;color:#fff}
-
-.pg{padding:36px 0 64px}
-.pg h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:8px 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
-.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);font:800 15px 'Assistant';text-decoration:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 2px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);font:800 15px 'Assistant';text-decoration:none;cursor:pointer}
 .chips a.on{background:var(--ink);color:#fff}
-.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin-top:20px}
-.pcard{display:flex;flex-direction:column;gap:6px;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:10px;background:#fff}
-.pcard img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;background:var(--paper)}
-.pcard b{font:600 17px/1.25 'Spectral',Georgia,serif}
-.pcard span{color:var(--muted);font-weight:700}
-.pcard[hidden]{display:none}
-.note{display:none;background:var(--paper);border-radius:12px;padding:10px 12px;font-size:14.5px;color:var(--muted);text-align:center}
+.note{display:none;background:var(--paper);border-radius:12px;padding:10px 12px;font-size:14.5px;color:var(--muted)}
 .note.on{display:block}
-.ph{border:2px dashed #c9b48f;border-radius:14px;padding:20px;color:var(--muted);background:#fffdf7}
-.ings{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:8px}
-.ings div{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
-.ings h3{font-size:20px;margin-bottom:6px}
-.rv{opacity:1;transform:none}
+.ingcards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin-top:20px}
+.ingcards div{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;font:600 18px/1.3 'Spectral',Georgia,serif}
+.usebox{margin-top:36px;max-width:720px}
+.usebox p{color:var(--muted);margin-top:8px;font-size:17px}
+[hidden]{display:none !important}
 </style>
 </head>
 <body>
@@ -261,35 +257,230 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
 <div class="bar">Free shipping over $40 · <b>Full refund within 30 days</b></div>
 <header id="top">
   <a href="index.html" aria-label="Untamed Organics home"><img src="logo.png" alt="Untamed Organics" width="150" height="80"></a>
-  <nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html#tallow-balms">Tallow Balms</a><a href="shop.html#oils">Organic Oils</a><a href="shop.html#hair-care">Hair Care</a><a href="shop.html">Shop All</a><a href="index.html#story">Our Story</a><a href="private-label.html">Private Label</a></nav>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html#tallow-balms">Tallow Balms</a><a href="shop.html#oils">Organic Oils</a><a href="shop.html#hair-care">Hair Care</a><a href="shop.html">Shop All</a><a href="index.html#story">Our Story</a><a href="private-label.html">Private Label</a></nav><button class="cartbtn" id="openCart" aria-label="Open cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="count">0</i></button>
 </header>
+
 <main class="wrap">
-  <div class="buy">
-    <div class="gal"><div class="slides" id="slides"></div></div>
+  <div class="buy" id="hero">
+    <div class="gal">
+      <div class="slides" id="slides"></div>
+      <div class="dots" id="dots"></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
     <div class="info">
-      <p class="eyebrow">Untamed Organics</p>
+      <div class="stars" id="starrow"><span>★★★★★</span><a href="#reviews" id="starlink"></a></div>
       <h1 id="pt"></h1>
-      <div class="price"><b id="pp"></b></div>
-      <ul class="vals"><li>Made by hand in small batches in Soquel, California</li><li>Free shipping on orders over $40</li></ul>
-      <button class="atc" onclick="document.getElementById('n').classList.add('on')">Add to cart · <span id="pa"></span></button>
-      <p class="note" id="n">This is a mock-up, so the cart isn't hooked up yet.</p>
-      <p class="guar">Not in love with it? Full refund within 30 days.</p>
-      <p class="ph">The full write-up for this product (what's in it, how to use it, reviews) goes here, in the same style as the Manuka page.</p>
-      <p><a href="shop.html">← Back to the shop</a></p>
+      <p class="sub" id="psub"></p>
+      <div class="quote" id="proof" hidden></div>
+      <div class="price" id="price"><b id="priceNow"></b><s id="priceWas" hidden></s><em id="save" hidden></em></div>
+      <ul class="vals" id="vals"></ul>
+      <div class="chips" id="vars" hidden></div>
+      <div class="ladder" id="bundles" role="radiogroup" aria-label="How many"></div>
+      <input type="checkbox" id="sub" hidden>
+      <button class="atc" id="atc">Add to cart · <span id="atcPrice"></span></button>
+      <p class="guar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Not in love with it? Full refund within 30 days.</p>
+      <p class="follow">Follow along: <a href="https://www.instagram.com/organicsuntamed/">Instagram</a> · <a href="https://www.tiktok.com/@untamedorganics">TikTok</a> · <a href="https://www.facebook.com/351597561378119">Facebook</a></p>
     </div>
   </div>
 </main>
+
+<section class="s paper" id="ingredients"><div class="wrap">
+  <p class="eyebrow rv">What's in it</p>
+  <h2 class="rv" id="ingH"></h2>
+  <div class="ingcards rv" id="ingcards"></div>
+  <div id="ingnote"></div>
+  <div class="usebox rv" id="usebox"><p class="eyebrow">How to use it</p><div id="use"></div></div>
+</div></section>
+
+<section class="s" id="clips"><div class="wrap">
+  <p class="eyebrow rv">Real people, real product</p>
+  <h2 class="rv">See it in use</h2>
+  <div class="clips" id="cliprow"></div>
+</div></section>
+
+<section class="s paper" id="founder"><div class="wrap founder">
+  <img class="rv" src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-16_at_8.54.47_PM.png?width=1100" alt="DiMarco Del Curto, founder, with one of the ranch's highland cows" loading="lazy" style="aspect-ratio:1/1;object-position:62% center">
+  <div>
+    <p class="eyebrow rv">From the founder</p>
+    <h2 class="rv">Raised on a ranch. Rebuilt my skincare from it.</h2>
+    <blockquote class="rv">“College changed things fast. Packaged food, fluorescent lights, and product labels that read like chemistry exams. So I went back to what I knew.”</blockquote>
+    <p class="rv"><cite>DiMarco Del Curto, founder</cite></p>
+    <div class="cta-inline rv"><button class="atc light" data-atc="1">Add to cart</button></div>
+  </div>
+</div></section>
+
+<section class="s" id="reviews"><div class="wrap">
+  <p class="eyebrow rv">Reviews</p>
+  <h2 class="rv">What buyers say</h2>
+  <div class="revhead rv"><span class="big" id="avg"></span><div><div style="color:var(--gold);letter-spacing:2px">★★★★★</div><small style="color:var(--muted)" id="rcount"></small></div>
+    <div class="bars" id="bars"></div></div>
+  <div class="revs" id="revlist"></div>
+</div></section>
+
+<section class="s paper" id="faq"><div class="wrap" style="max-width:780px">
+  <h2 class="rv">Questions before you buy</h2>
+  <details id="faqIng"><summary>What's in it?</summary><p id="faqIngA"></p></details>
+  <details id="faqSize"><summary>What size is it?</summary><p id="faqSizeA"></p></details>
+  <details><summary>How does shipping work?</summary><p>Free shipping on orders over $40.</p></details>
+  <details><summary>What if I don't like it?</summary><p>Full refund within 30 days, even if you've opened or used it. You usually won't need to send it back. Just reach out. Original shipping isn't refunded.</p></details>
+  <div class="final"><h2>Ready to try it?</h2><button class="atc" data-atc="1">Add to cart · <span id="finalPrice"></span></button><p class="g">Full refund within 30 days · Made by hand in Soquel, CA</p><p style="margin-top:14px"><a href="shop.html">← Back to the shop</a></p></div>
+</div></section>
+
 <footer id="foot">
   <div class="soc"><a href="shop.html">Shop all</a><a href="index.html#story">Our story</a><a href="private-label.html">Private label</a><a href="https://www.instagram.com/organicsuntamed/">Instagram</a><a href="https://www.facebook.com/351597561378119">Facebook</a><a href="https://www.tiktok.com/@untamedorganics">TikTok</a></div>
   Untamed Organics · Soquel, California · support@organicsuntamed.com
 </footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <img id="stickyImg" src="" alt="">
+  <div><b id="stickyName"></b><small><span id="stickyStar"></span><span id="stickyPrice"></span></small></div>
+  <button class="atc" data-atc="sel">Add to cart</button>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true">
+  <div class="dh"><h3>Your cart</h3><button class="x" id="closeCart" aria-label="Close cart">×</button></div>
+  <div class="ship"><p id="shipMsg">You unlocked free shipping</p><div class="track"><i id="shipFill"></i></div></div>
+  <div id="lines"></div>
+  <div class="upsell"><span>Add a <b>Tallow Lip Balm 4-pack</b> for $11.99</span><button id="addLip">Add</button></div>
+  <div class="drev" id="drev" hidden></div>
+  <div class="foot"><div class="row"><span>Total</span><span id="total">$0.00</span></div><a class="atc" href="#" onclick="this.textContent='Mock-up: checkout isn\'t hooked up yet';return false">Checkout securely</a><p class="g">Full refund within 30 days · Concept: checkout opens his live store.</p></div>
+</aside>
+
 <script>
-const D={"tick-mosquito-repellent-tallow-balm": {"t": "Tick + Mosquito Repellent Tallow Balm", "p": "25.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow_Manuka_Black_Seed_1.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tick_Tallow_Balm.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_547796dc-04c0-466d-84f8-d77a84b1593d.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/10_5e87cf6a-7fd2-442a-94f6-d13b0e31d4eb.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_522e5ae8-816b-46f6-a0fd-addbbeedcb95.png?width=900"]}, "tallow-solid-cologne": {"t": "Tallow Solid Cologne", "p": "23.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ac0e84ea-3a0b-409a-a435-d0ef3a19f282.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_57231208-9696-4c4b-aa38-cca0309ef5ce.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_bad85aba-f4e6-46f6-ab79-c03f7bfbb0d7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_60233828-90a2-4532-9aec-a658fdd69e4a.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_a42974f0-400f-4e2d-a87e-7cf897eccb66.png?width=900"]}, "tallow-manuka-black-seed-frankincense-skin-balm": {"t": "Tallow, Manuka, Black Seed & Frankincense Skin Balm", "p": "22.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_67010764-4faf-485d-b4a8-ce7c9b581897.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_e60453f3-263a-4d73-8bfe-3f92689ca830.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_b0735c9b-a451-4f02-9905-b79915bb0802.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_b208fa6e-90bc-4bf0-9c7d-d1a04ce8c003.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_403882ff-c07b-49e1-89de-d61f68232d91.png?width=900"]}, "tallow-helichrysum-restorative-balm": {"t": "Tallow + Helichrysum Restorative Balm", "p": "22.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_a181e20f-5334-4eb0-b77c-87da8e798589.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_80bca92b-b17d-428c-9f87-b1ce2b54364b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_fca815cc-aca9-4418-9c93-447e13e37989.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_3c58ec72-693d-4213-820a-b54c12e69648.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_fde8e60e-77c8-4685-9913-59c18d0ecb61.png?width=900"]}, "tallow-beeswax-candle": {"t": "Tallow + Beeswax Candle", "p": "24.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_5dc45c1e-7af0-4639-bf65-e748c6b85ac7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_731b9614-082f-4394-b33a-5c4ec27981d7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_1cd0df12-c0bf-44d7-9ac2-d72698982fcc.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_fc2e5d20-5dbc-4165-825b-f583f853cf89.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_3646ad1d-5054-478b-8594-8112c12a5aa0.png?width=900"]}, "tea-tree-neem-tallow-balm": {"t": "Antifungal Tallow Skin Balm", "p": "19.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-29_at_2.35.35_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_03_27_14_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-05-04_at_7.28.42_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-05-04_at_7.27.31_PM.png?width=900"]}, "tallow-pomade": {"t": "Tallow Hair Clay Pomade", "p": "21.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_3.32.39_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.04_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.55_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.37.27_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.25_PM.png?width=900"]}, "hair-growth-oil": {"t": "Hair Growth Oil", "p": "19.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/FinalFinal_1.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_af7bde5b-fc14-41ce-adcd-c2431ef7f65b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_d379ffbb-7bfc-40c0-bc8d-f9a468673f11.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_f5d26aa7-42f2-4cdf-a4ab-2d703c147806.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_83eebd4a-76ea-4eb2-b7c6-6f3a682d345b.png?width=900"]}, "time-tamer-roller": {"t": "Under-Eye & Fine-Line Facial Oil Roller (Time Tamer)", "p": "15.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Edit_4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_d09b193e-4a5b-4c82-9080-34ba49e5802e.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_adbf24aa-e711-4cd9-9aa6-0466b5371a30.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_16a41b87-71a1-4230-ba37-e49a4f08fec4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_92da37fb-013c-4f13-8791-4e6c0775028a.png?width=900"]}, "tallow-castor-frankincense-skin-balm": {"t": "Tallow, Castor, & Frankincense Skin Balm", "p": "17.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Final_90f01ff4-4f01-4e0b-a4f5-71062fe81044.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_4fa61108-5778-4efb-b829-c1a534ea6214.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_0be99123-627d-4f4f-a23b-e2edc12d9186.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/AntifungalListingImages_2.png?width=900"]}, "youth-elixir-roller": {"t": "Anti-Aging Frankincense Facial Oil Roller (Youth Elixir)", "p": "14.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Edit_1b797179-ea73-44d9-9af0-5adf06aeefea.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_f45f37c5-e91f-47d5-b008-0f4ac8a3ac5b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_d3ea24f1-4e25-41bf-bb27-fc8f443b72fc.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_7d8a6ba3-eecb-49f1-94f9-8b3cad929fe4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_e663db4e-32bd-44ca-9798-2ec99b53ec30.png?width=900"]}, "100-organic-castor-oil-roller": {"t": "Castor Oil Roller", "p": "10.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Roller_Amazon_Images.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_14_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_32_28_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_18_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_31_PM.png?width=900"]}, "tallow-honey-skin-balm": {"t": "Tallow & Honey Skin Balm", "p": "14.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_04ec620e-5491-46fe-9264-abd452c2ec15.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_33d9423c-cd74-4f6f-a101-27c4e0813bc7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_90eeaa12-4fdb-4b28-8108-39c15a767de3.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_170e817d-8812-41fc-8575-830c6b9f9f29.png?width=900"]}, "all-natural-dry-shampoo-powder": {"t": "Dry Shampoo Powder", "p": "14.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/FinalLight_0a0192d0-a939-417c-8416-dcd3ceeef637.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_15f10d6a-2cce-4310-8ccf-deb40a441e68.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_8435839d-13e0-4f56-a1b3-7d3b34d4ab6c.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_dde0893e-c0f3-4b11-8c4a-5fdec96fe2d2.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_1ad4af0e-af00-4e40-a51c-d7244e6a73c1.jpg?width=900"]}, "100-grass-fed-grass-finished-lip-balm": {"t": "Tallow Lip Balm (4-Pack)", "p": "11.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ee7865a5-c0da-47af-a611-f0390ea26122.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/19.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/20_9f4508b6-db0f-4243-ad69-4df0dbd2c1b0.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Antifungal_Listing_Images_4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_f5701f0d-d623-46a9-aff7-3089e43dcd37.png?width=900"]}, "natural-tooth-powder": {"t": "Tooth Powder", "p": "19.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Final_81b3a8f8-da18-4194-9e5d-b1a40f93dd28.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_db752371-7644-47af-825c-ce60aa3cad9d.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_a82b128c-556c-4327-97a3-31796c88b952.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/9_6fb824f2-2466-47dd-8e95-7ee15571ee60.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_6c64a56d-ee14-4cf2-8d0c-8f6cdbd872f9.png?width=900"]}, "100-grass-fed-grass-finished-tallow-skin-balm": {"t": "Pure Tallow Skin Balm", "p": "13.99", "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_9e9293af-9432-42e5-9836-9051b5092644.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_copy.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_copy.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_c8c59d2f-4605-40de-adb0-2416fb583200.png?width=900"]}};
-const d=D[new URLSearchParams(location.search).get('p')]||Object.values(D)[0];
-document.title=d.t+' · Untamed Organics (mock-up)';
-pt.textContent=d.t;pp.textContent='$'+d.p;pa.textContent='$'+d.p;
-slides.innerHTML=d.i.map(s=>'<figure><img src="'+s+'" alt="" width="900" height="900"></figure>').join('');
+const ALL = {"tick-mosquito-repellent-tallow-balm": {"t": "Tick + Mosquito Repellent Tallow Balm", "p": "25.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow_Manuka_Black_Seed_1.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tick_Tallow_Balm.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_547796dc-04c0-466d-84f8-d77a84b1593d.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/10_5e87cf6a-7fd2-442a-94f6-d13b0e31d4eb.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_522e5ae8-816b-46f6-a0fd-addbbeedcb95.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_ea549053-e2f6-464b-9790-be5c3ea14b4f.png?width=900"], "ing": [], "ingNote": ["Active ingredients: Organic Geranium Oil 2.0%, Organic Cedarwood Oil 1.2%, Organic Citronella Oil 0.8%, Organic Peppermint Oil 0.5%, Organic Lemongrass Oil 0.25%, Organic Clove Bud Oil 0.2%.", "Other ingredients: Grass-Fed Beef Tallow, Organic Jojoba Oil, Organic Beeswax, Organic Neem Oil, Organic Patchouli Oil, Tocopherol (Vitamin E)."], "use": ["Scoop a small amount and massage into exposed skin before outdoor activity until evenly spread. Focus on ankles, wrists, arms, neck, and lower legs.", "Reapply as needed after sweating, swimming, towel drying, or long hours outside."], "size": "Reusable 2 oz. amber glass jar.", "n": 1, "avg": 3.0, "s5": 0, "s4": 0, "s3": 1, "r": []}, "tallow-solid-cologne": {"t": "Tallow Solid Cologne", "p": "23.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ac0e84ea-3a0b-409a-a435-d0ef3a19f282.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_57231208-9696-4c4b-aa38-cca0309ef5ce.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_bad85aba-f4e6-46f6-ab79-c03f7bfbb0d7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_60233828-90a2-4532-9aec-a658fdd69e4a.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_a42974f0-400f-4e2d-a87e-7cf897eccb66.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_766678f0-f934-490e-905a-b7b12b2d3e53.png?width=900"], "ing": ["Grass-Fed, Grass-Finished Beef Tallow", "Raw Beeswax", "Certified Organic Sandalwood Essential Oil", "Certified Organic Cedarwood Essential Oil", "Certified Organic Frankincense Essential Oil", "Certified Organic Vetiver Essential Oil"], "ingNote": ["Essential oils only — no synthetic fragrance, no alcohol, no filler oils."], "use": ["Use it like a balm. Swipe a small amount with your fingertip, warm it between your fingers, then dab onto pulse points — wrists, neck, behind the ears, or inner elbows.", "As it warms on your skin, the aroma blooms and develops naturally. Because Stonewood is scented with essential oils only (no synthetic fixatives), reapply throughout the day as desired."], "size": "0.5 oz. Reusable slide-top metal tin.", "n": 2, "avg": 5.0, "s5": 2, "s4": 0, "s3": 0, "r": [{"b": "As described. I like the the description, \"...a scent that wears close to the skin\". Mature and mellow, warm and a little rugged, pleasant and clean.", "n": "John W."}, {"b": "Great product, the fragrance and type of natural product is exactly what I was looking for and is great on my skin. Doesn't bother my nose or skin. Well done!", "n": "Mark B."}]}, "tallow-helichrysum-restorative-balm": {"t": "Tallow + Helichrysum Restorative Balm", "p": "22.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_a181e20f-5334-4eb0-b77c-87da8e798589.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_80bca92b-b17d-428c-9f87-b1ce2b54364b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_fca815cc-aca9-4418-9c93-447e13e37989.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_3c58ec72-693d-4213-820a-b54c12e69648.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_fde8e60e-77c8-4685-9913-59c18d0ecb61.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_b1d98714-ff2f-4779-8dd5-8726ca02f41a.png?width=900"], "ing": ["Grass-Fed Beef Tallow", "Raw Organic Beeswax", "Organic Jojoba Oil", "Organic Calendula Extract", "Organic Helichrysum Essential Oil", "Vitamin E"], "ingNote": [], "use": [], "size": "2 oz. Reusable amber glass jar.", "n": 1, "avg": 5.0, "s5": 1, "s4": 0, "s3": 0, "r": []}, "tallow-beeswax-candle": {"t": "Tallow + Beeswax Candle", "p": "24.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_5dc45c1e-7af0-4639-bf65-e748c6b85ac7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_731b9614-082f-4394-b33a-5c4ec27981d7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_1cd0df12-c0bf-44d7-9ac2-d72698982fcc.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_fc2e5d20-5dbc-4165-825b-f583f853cf89.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_3646ad1d-5054-478b-8594-8112c12a5aa0.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_16e5bcac-4232-4864-866b-28d45d20871b.png?width=900"], "ing": ["Grass-Fed Tallow", "Raw Organic Beeswax", "Organic Lavender Essential Oil", "Organic Eucalyptus Essential Oil", "Organic Cedarwood Essential Oil", "Lead-Free Cotton Wick"], "ingNote": [], "use": ["Trim the wick to ¼\" before each burn.", "On the first burn, allow the wax to melt to the edges of the jar.", "Burn for up to 3 hours at a time."], "size": "8 oz. Reusable amber glass jar.", "n": 0, "avg": 0, "s5": 0, "s4": 0, "s3": 0, "r": []}, "tea-tree-neem-tallow-balm": {"t": "Antifungal Tallow Skin Balm", "p": "19.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-29_at_2.35.35_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_03_27_14_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-05-04_at_7.28.42_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-05-04_at_7.27.31_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_copy.png?width=900"], "ing": ["Grass-Fed, Grass-Finished Beef Tallow", "Organic Beeswax", "Organic Castor Oil", "Organic Neem Oil", "Organic Tea Tree Essential Oil", "Organic Eucalyptus Essential Oil", "Organic Lavender Essential Oil", "Organic Thyme Essential Oil", "Organic Frankincense Essential Oil"], "ingNote": [], "use": ["Apply a thin layer to clean, dry skin up to twice daily. Best on feet, skin folds, underarms, groin-adjacent areas, or stubborn dry patches that need botanical support.", "For external use only. A little goes a long way. Patch test before first use."], "size": "2 oz. Amber glass jar.", "n": 8, "avg": 4.6, "s5": 6, "s4": 1, "s3": 1, "r": [{"b": "Loved this stuff", "n": "Sheree P."}]}, "tallow-pomade": {"t": "Tallow Hair Clay Pomade", "p": "21.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_3.32.39_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.04_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.55_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.37.27_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.36.25_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-04-21_at_1.35.42_PM.png?width=900"], "ing": ["Grass-Fed, Grass-Finished Beef Tallow", "Organic Beeswax", "Kaolin Clay", "Bentonite Clay", "Organic Jojoba Oil", "Organic Castor Oil", "Organic Pine Essential Oil", "Organic Sandalwood Essential Oil"], "ingNote": [], "use": ["Scoop a small amount and work between your palms until soft. Apply to damp or dry hair and style as desired.", "A little goes a long way. Suitable for daily use. Emulsify well in your hands before applying for even hold."], "size": "2 oz. Reusable metal tin.", "n": 5, "avg": 5.0, "s5": 5, "s4": 0, "s3": 0, "r": [{"b": "The best pomade I’ve used. The smell is great, the hold is fantastic, and the fact that it's all natural is icing on the cake. I’ll continue to use this fantastic product", "n": "Tristan"}, {"b": "Purchased for my son, and he loves it! Keeps his hair styled without making it crunchy or sticky and he really likes how it makes his hair soft.", "n": "Ivy V."}, {"b": "Love this product! 10/10", "n": "Verified buyer"}]}, "hair-growth-oil": {"t": "Hair Growth Oil", "p": "19.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/FinalFinal_1.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_af7bde5b-fc14-41ce-adcd-c2431ef7f65b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_d379ffbb-7bfc-40c0-bc8d-f9a468673f11.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_f5d26aa7-42f2-4cdf-a4ab-2d703c147806.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_83eebd4a-76ea-4eb2-b7c6-6f3a682d345b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_bc4b62cf-971b-4d76-b5b6-2f077a313317.png?width=900"], "ing": ["Organic Cold-Pressed Castor Oil", "Organic Pumpkin Seed Oil", "Organic Rosemary Essential Oil", "Organic Peppermint Essential Oil"], "ingNote": [], "use": ["Pre-wash treatment: Apply from roots to ends, leave on for at least 30 minutes (or overnight), then wash with a gentle shampoo.", "Ends: Use a tiny amount on dry ends to soften and add shine. Consistency over 8–12 weeks matters most."], "size": "2 oz. glass dropper bottle.", "n": 2, "avg": 5.0, "s5": 2, "s4": 0, "s3": 0, "r": []}, "time-tamer-roller": {"t": "Under-Eye & Fine-Line Facial Oil Roller (Time Tamer)", "p": "15.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Edit_4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_d09b193e-4a5b-4c82-9080-34ba49e5802e.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_adbf24aa-e711-4cd9-9aa6-0466b5371a30.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_16a41b87-71a1-4230-ba37-e49a4f08fec4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_92da37fb-013c-4f13-8791-4e6c0775028a.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_955b0685-ca5a-4eef-aeae-d72691e63935.png?width=900"], "ing": [], "ingNote": [], "use": [], "size": "", "n": 1, "avg": 5.0, "s5": 1, "s4": 0, "s3": 0, "r": [{"b": "I apply the under-eye oil at night, and I actually use it because the roller is so convenient.", "n": "Nunez"}]}, "youth-elixir-roller": {"t": "Anti-Aging Frankincense Facial Oil Roller (Youth Elixir)", "p": "14.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Edit_1b797179-ea73-44d9-9af0-5adf06aeefea.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_f45f37c5-e91f-47d5-b008-0f4ac8a3ac5b.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_d3ea24f1-4e25-41bf-bb27-fc8f443b72fc.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_7d8a6ba3-eecb-49f1-94f9-8b3cad929fe4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_e663db4e-32bd-44ca-9798-2ec99b53ec30.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_eb94f445-9d5a-4171-8889-311356d8c388.png?width=900"], "ing": ["Organic Castor Oil", "Organic Sweet Almond Oil", "Organic Rosehip Oil", "Organic Jojoba Oil", "Organic Frankincense Essential Oil"], "ingNote": [], "use": ["Apply the roller ball to clean, dry skin.", "Gently massage into targeted areas — under-eyes, face, and neck.", "Keep oil out of the eyes themselves. A light roll is enough."], "size": "10mL Glass roller bottle with stainless steel roller ball.", "n": 4, "avg": 4.8, "s5": 3, "s4": 1, "s3": 0, "r": [{"b": "Thank you for this product. My clients are liking your line.", "n": "Becky"}]}, "100-organic-castor-oil-roller": {"t": "Castor Oil Roller", "p": "10.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Roller_Amazon_Images.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_14_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_32_28_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_18_PM.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/ChatGPT_Image_Jun_29_2026_06_11_31_PM.png?width=900"], "ing": ["100% Pure, USDA Certified Organic Castor Oil"], "ingNote": ["Single-origin, cold-pressed, hexane-free."], "use": ["Roll a small amount onto the target area and gently massage in.", "Use night or morning. A little goes a long way."], "size": "10 mL Glass roller bottle with glass roller ball.", "n": 20, "avg": 4.3, "s5": 16, "s4": 1, "s3": 3, "r": [{"b": "Love this product. I use this and the tallow castor plus frankincense..", "n": "Callie S."}, {"b": "So far I’m loving this product", "n": "Sandy B."}, {"b": "Love your products!! Will continue using them.", "n": "Linda M."}, {"b": "I like the roller because it distributes the castor oil smoothly and evenly. Castor oil being a thick oil can sometimes drag ans pull on the skin and with the roller, there is no pulling.", "n": "Donna"}, {"b": "It was the quality of castor oil I wanted in a roller. I would recommend it", "n": "Laurel"}, {"b": "Smoothes out your lips.", "n": "Lucretia"}]}, "tallow-honey-skin-balm": {"t": "Tallow & Honey Skin Balm", "p": "14.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_04ec620e-5491-46fe-9264-abd452c2ec15.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_33d9423c-cd74-4f6f-a101-27c4e0813bc7.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_90eeaa12-4fdb-4b28-8108-39c15a767de3.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_170e817d-8812-41fc-8575-830c6b9f9f29.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_62e25e11-eaf6-4f2b-b9c2-b52bb4cbb584.png?width=900"], "ing": ["Grass-Fed, Grass-Finished Beef Tallow", "Wild Raw Honey", "Organic Beeswax"], "ingNote": [], "use": ["Warm a small amount between your fingertips and massage into clean, slightly damp skin. Use daily on the face, hands, lips, elbows, knees, feet, cuticles, or anywhere extra moisture is needed.", "For the richest moisture, apply after washing or bathing while skin is still slightly damp. A little goes a long way."], "size": "2 oz. Reusable amber glass jar.", "n": 25, "avg": 5.0, "s5": 24, "s4": 1, "s3": 0, "r": [{"b": "Incredible tallow! Goes on so smoothly! Love it!", "n": "Rebecca H."}, {"b": "Love this product- love it so much that I gave a jar to each of my close friends!", "n": "Wend"}, {"b": "Just bought this product and it's great. Will buy again", "n": "Wendy"}, {"b": "Love this product", "n": "Jeremy B."}, {"b": "Great, good, bueno.", "n": "John"}, {"b": "I like it, but the one with Frankincense is my favorite.", "n": "Verified buyer"}]}, "all-natural-dry-shampoo-powder": {"t": "Dry Shampoo Powder", "p": "14.99", "v": ["Light", "Dark"], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/FinalLight_0a0192d0-a939-417c-8416-dcd3ceeef637.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_15f10d6a-2cce-4310-8ccf-deb40a441e68.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_8435839d-13e0-4f56-a1b3-7d3b34d4ab6c.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_dde0893e-c0f3-4b11-8c4a-5fdec96fe2d2.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/5_1ad4af0e-af00-4e40-a51c-d7244e6a73c1.jpg?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_a308d888-5444-4663-a774-54c6431a0bc2.jpg?width=900"], "ing": ["Arrowroot Powder", "Bentonite Clay", "Baking Soda", "Cacao Powder"], "ingNote": [], "use": ["Pump a small amount at the roots, then massage in with your fingertips or a brush for even distribution.", "Perfect for refreshing hair between washes, adding lift, and staying fresh on busy or travel days."], "size": "2.7 oz. Pump-action bottle.", "n": 2, "avg": 5.0, "s5": 2, "s4": 0, "s3": 0, "r": []}, "100-grass-fed-grass-finished-lip-balm": {"t": "Tallow Lip Balm (4-Pack)", "p": "11.99", "v": ["Unscented", "Peppermint"], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_ee7865a5-c0da-47af-a611-f0390ea26122.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/19.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/20_9f4508b6-db0f-4243-ad69-4df0dbd2c1b0.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Antifungal_Listing_Images_4.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_f5701f0d-d623-46a9-aff7-3089e43dcd37.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_6127ccd5-aa10-4371-950b-65a4ffa84aa7.png?width=900"], "ing": [], "ingNote": ["Unscented: Grass-Fed, Grass-Finished Beef Tallow, Organic Raw Beeswax.", "Peppermint: Grass-Fed, Grass-Finished Beef Tallow, Organic Raw Beeswax, Organic Peppermint Essential Oil."], "use": ["Carry a tube with you for all-day hydration. Perfect before heading into wind, cold, sun, or dry indoor air."], "size": "4-pack of lip balm tubes.", "n": 26, "avg": 5.0, "s5": 25, "s4": 1, "s3": 0, "r": [{"b": "Best lip balm I’ve ever used ever!", "n": "Verified buyer"}, {"b": "Love these , the best ! Won’t use anything else.", "n": "Devan E."}, {"b": "I went through multiple lip balms... this one turn out to be my favorite, provide the smoothness and moister", "n": "Irina M."}, {"b": "This is by far my favorite chapstick. The mint flavor is not overwhelming, and it has a real nice consistency. I bought the 4 pack to give away as little gifts!", "n": "Molly N."}, {"b": "Best chapstick I’ve ever used! Very moisturizing, and lasts days! I used to put on chapstick several times a day, and now I’m able to go 1-2 day without having to re-apply.", "n": "Verified buyer"}, {"b": "All products including lip balms are so good! Quickly absorbed by skin, deep moisturizing effect. Love them!", "n": "Verified buyer"}]}, "natural-tooth-powder": {"t": "Tooth Powder", "p": "19.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Final_81b3a8f8-da18-4194-9e5d-b1a40f93dd28.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_db752371-7644-47af-825c-ce60aa3cad9d.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_a82b128c-556c-4327-97a3-31796c88b952.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/9_6fb824f2-2466-47dd-8e95-7ee15571ee60.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_6c64a56d-ee14-4cf2-8d0c-8f6cdbd872f9.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/10_2e554a92-19e9-44d8-b2ee-31d069514902.png?width=900"], "ing": ["Bentonite Clay", "Calcium Carbonate", "Baking Soda", "Himalayan Pink Salt"], "ingNote": [], "use": ["Wet your toothbrush with water.", "Dip the bristles into the tooth powder.", "Gently brush your teeth and massage your gums."], "size": "2 oz glass jar. Approximately 400+ uses per jar.", "n": 2, "avg": 5.0, "s5": 2, "s4": 0, "s3": 0, "r": []}, "100-grass-fed-grass-finished-tallow-skin-balm": {"t": "Pure Tallow Skin Balm", "p": "13.99", "v": [], "i": ["https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_9e9293af-9432-42e5-9836-9051b5092644.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/6_copy.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_copy.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_c8c59d2f-4605-40de-adb0-2416fb583200.png?width=900", "https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_f5701f0d-d623-46a9-aff7-3089e43dcd37.png?width=900"], "ing": ["Grass-Fed, Grass-Finished Beef Tallow", "Organic Raw Beeswax"], "ingNote": [], "use": ["Scoop a small amount, warm it between your fingertips until it melts, then massage into clean, slightly damp skin on the face or body.", "Use morning and night, or anytime skin feels dry."], "size": "2 oz. Reusable glass jar.", "n": 17, "avg": 4.8, "s5": 15, "s4": 1, "s3": 1, "r": [{"b": "Very good for Smooth Skin", "n": "Elijah H."}, {"b": "I love this balm. I love the way it makes my skin feel. It goes on a little oily but it quickly dissolves into my skin. Great product.", "n": "Verified buyer"}, {"b": "Love the consistency and doesn’t smell at all. I am using it day and night. Also loved the lip balm I got as a gift. Thank you.", "n": "Verified buyer"}, {"b": "Love the consistency and lack of smell!", "n": "Miranda R."}, {"b": "I just love it It's 100% tallow and that's exactly what I want it I didn't want anything mixed in with it and it's not whipped per se", "n": "Ernie L."}, {"b": "Silky smooth on the skin, it feels clean but soft all day. Buy it!!", "n": "Laura"}]}};
+const key = new URLSearchParams(location.search).get('p');
+const PD = ALL[key] || Object.values(ALL)[0];
+(() => {
+  const $ = s => document.querySelector(s), esc = t => t.replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+  const p = +PD.p, money = n => '$' + n.toFixed(2);
+  document.title = PD.t + ' · Untamed Organics (mock-up)';
+  $('#pt').textContent = PD.t;
+  $('#psub').textContent = PD.size;
+  $('#slides').innerHTML = PD.i.map((s, i) => `<figure><img src="${s}" alt="${esc(PD.t)}, photo ${i + 1}" width="900" height="900"${i ? ' loading="lazy"' : ''}></figure>`).join('');
+  $('#dots').innerHTML = PD.i.map((_, i) => `<span${i ? '' : ' class="on"'}></span>`).join('');
+  if (PD.n) $('#starlink').textContent = PD.avg.toFixed(1) + ' from ' + PD.n + (PD.n === 1 ? ' review' : ' reviews'); else $('#starrow').hidden = true;
+  if (PD.r.length) { $('#proof').hidden = false; $('#proof').innerHTML = `“<b>${esc(PD.r[0].b)}</b>” — ${esc(PD.r[0].n)} ★★★★★`; $('#drev').hidden = false; $('#drev').innerHTML = `★★★★★ “<b>${esc(PD.r[0].b)}</b>” — ${esc(PD.r[0].n)}`; }
+  $('#priceNow').textContent = money(p);
+  const vals = [];
+  if (PD.ing.length) vals.push(PD.ing.length + (PD.ing.length === 1 ? ' ingredient' : ' ingredients') + ', all named on the label');
+  vals.push('Made by hand in small batches in Soquel, California', 'Free shipping on orders over $40');
+  $('#vals').innerHTML = vals.map(v => `<li>${v}</li>`).join('');
+  if (PD.v.length) { $('#vars').hidden = false; $('#vars').innerHTML = PD.v.map((v, i) => `<a role="button" tabindex="0" class="${i ? '' : 'on'}" data-v="${esc(v)}">${esc(v)}</a>`).join(''); }
+  const word = n => n === 1 ? '1' : n + ' of them';
+  $('#bundles').innerHTML = [1, 2, 3].map(n => { const t = Math.round(p * n * 100) / 100; return `<button class="opt${n === 1 ? ' on' : ''}" role="radio" aria-checked="${n === 1}" data-n="${n}" data-p="${t}" data-w="${t}">${t >= 40 ? '<span class="tag ship">Ships free</span>' : ''}<span class="r"></span><span><b>${n === 1 ? 'Just one' : 'Pack of ' + n}</b><small>${n === 1 ? 'Try it' : n === 2 ? 'One to keep, one to share' : 'Stock up'}</small></span><span class="pr"><b>${money(t)}</b></span></button>`; }).join('');
+  $('#atcPrice').textContent = money(p); $('#finalPrice').textContent = money(p);
+  // what's in it
+  if (PD.ing.length) { $('#ingH').textContent = PD.ing.length === 1 ? 'One ingredient. Nothing hidden.' : PD.ing.length + ' ingredients. Nothing hidden.'; $('#ingcards').innerHTML = PD.ing.map(x => `<div>${esc(x)}</div>`).join(''); }
+  else { $('#ingH').textContent = 'What goes in'; $('#ingcards').hidden = true; }
+  $('#ingnote').innerHTML = PD.ingNote.map(x => `<p class="lead rv" style="margin-top:14px">${esc(x)}</p>`).join('');
+  if (!PD.ing.length && !PD.ingNote.length) { $('#ingH').hidden = true; $('#faqIng').hidden = true; }
+  $('#faqIngA').textContent = PD.ing.length ? PD.ing.join(', ') + '.' : PD.ingNote.join(' ');
+  if (PD.use.length) $('#use').innerHTML = PD.use.map(x => `<p>${esc(x)}</p>`).join(''); else $('#usebox').hidden = true;
+  if (!PD.ing.length && !PD.ingNote.length && !PD.use.length) $('#ingredients').hidden = true;
+  if (PD.size) $('#faqSizeA').textContent = PD.size; else $('#faqSize').hidden = true;
+  // clips are placeholders until the shoot footage exists
+  const labels = ['Customer clip from the shoot', 'How a batch is made', 'Up close', 'Texture test'];
+  $('#cliprow').innerHTML = labels.map((l, i) => `<div class="clip rv"><img src="${(PD.i[i % PD.i.length]).replace('width=900', 'width=400')}" alt="" loading="lazy"><div class="play"><i>▶</i></div><small>${l}</small></div>`).join('');
+  // reviews: real ones for this product only
+  if (PD.n) {
+    $('#avg').textContent = PD.avg.toFixed(1); $('#rcount').textContent = PD.n + (PD.n === 1 ? ' review' : ' reviews') + ' on this product';
+    $('#bars').innerHTML = [[5, PD.s5], [4, PD.s4], [3, PD.s3]].map(([s, k]) => `<div><span>${s === 3 ? '≤3' : s}★</span><i style="--w:${Math.round(k / PD.n * 100)}%"></i><span>${k}</span></div>`).join('');
+    $('#revlist').innerHTML = PD.r.map(r => `<div class="rev rv"><span>★★★★★</span><p>“${esc(r.b)}”</p><small>${esc(r.n)}${r.n === 'Verified buyer' ? '' : '<em>Verified buyer</em>'}</small></div>`).join('');
+    if (!PD.r.length) $('#revlist').hidden = true;
+  } else $('#reviews').hidden = true;
+  $('#stickyImg').src = PD.i[0].replace('width=900', 'width=120'); $('#stickyName').textContent = PD.t;
+  $('#stickyStar').textContent = PD.n ? '★ ' + PD.avg.toFixed(1) + ' · ' : '';
+})();
 </script>
-<script src="motion.js"></script>
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const money = n => '$' + n.toFixed(2);
+  const FREE = 40; // his free-shipping line
+
+  // Gallery: swipe, dots, desktop thumbnails
+  const slides = $('#slides'), dots = $$('#dots span'), imgs = $$('#slides img');
+  $('#thumbs').innerHTML = imgs.map((im, i) => `<button class="${i ? '' : 'on'}" aria-label="Photo ${i + 1}"><img src="${im.src.replace('width=900', 'width=160')}" alt=""></button>`).join('');
+  const thumbs = $$('#thumbs button');
+  thumbs.forEach((t, i) => t.addEventListener('click', () => slides.scrollTo({ left: i * slides.clientWidth, behavior: 'smooth' })));
+  slides.addEventListener('scroll', () => { const i = Math.round(slides.scrollLeft / slides.clientWidth); dots.forEach((d, j) => d.classList.toggle('on', i === j)); thumbs.forEach((d, j) => d.classList.toggle('on', i === j)); }, { passive: true });
+
+  // Bundle ladder; the middle option is pre-selected
+  let pick = { n: 1, p: +PD.p, w: +PD.p };
+  const opts = $$('.opt');
+  function render() {
+    const sub = false;
+    const p = pick.p, was = pick.w;
+    $('#priceNow').textContent = money(p);
+    $('#priceWas').textContent = money(was);
+    
+    $('#atcPrice').textContent = money(p) + (p >= FREE ? ' · ships free' : '');
+    $('#stickyPrice').textContent = (pick.n === 1 ? 'Just one' : 'Pack of ' + pick.n) + ' · ' + money(p) + (p >= FREE ? ' · ships free' : '');
+  }
+  function choose(n) {
+    opts.forEach(x => { const on = +x.dataset.n === n; x.classList.toggle('on', on); x.setAttribute('aria-checked', on); if (on) pick = { n, p: +x.dataset.p, w: +x.dataset.w }; });
+    if (n !== 1) $('#sub').checked = false;
+    render();
+  }
+  opts.forEach(o => o.addEventListener('click', () => choose(+o.dataset.n)));
+  $('#sub').addEventListener('change', e => { if (e.target.checked) choose(1); render(); });
+
+  // Variants (scent or shade)
+  let vsel = PD.v[0] || '';
+  $$('#vars a').forEach(a => a.addEventListener('click', () => { vsel = a.dataset.v; $$('#vars a').forEach(x => x.classList.toggle('on', x === a)); }));
+
+  // Cart
+  const cart = [];
+  function addBalm() {
+    const sub = $('#sub').checked && pick.n === 1;
+    cart.push({ name: PD.t, note: (pick.n === 1 ? 'Just one' : 'Pack of ' + pick.n) + (vsel ? ' · ' + vsel : ''), price: pick.p, img: PD.i[0].replace('width=900', 'width=160') });
+    drawCart(); open(true);
+  }
+  function drawCart() {
+    const tot = Math.round(cart.reduce((s, l) => s + l.price, 0) * 100) / 100;
+    $('#lines').innerHTML = cart.map(l => `<div class="line"><img src="${l.img}" alt=""><div><b>${l.name}</b><br><small>${l.note}</small></div><b>${money(l.price)}</b></div>`).join('');
+    $('#total').textContent = money(tot);
+    const left = Math.max(0, FREE - tot);
+    $('#shipFill').style.width = Math.min(100, tot / FREE * 100) + '%';
+    $('#shipFill').classList.toggle('done', left === 0);
+    $('#shipMsg').textContent = left === 0 ? 'You unlocked free shipping' : `You're ${money(left)} away from free shipping`;
+    $('#count').textContent = cart.length; $('#count').classList.toggle('on', cart.length > 0);
+  }
+  function open(on) { $('#drawer').classList.toggle('on', on); $('#scrim').classList.toggle('on', on); $('#drawer').setAttribute('aria-hidden', !on); }
+  $('#atc').addEventListener('click', addBalm);
+  $$('[data-atc]').forEach(b => b.addEventListener('click', () => { if (b.dataset.atc !== 'sel') choose(+b.dataset.atc); addBalm(); }));
+  $('#addLip').addEventListener('click', () => { cart.push({ name: 'Tallow Lip Balm (4-Pack)', note: 'Unscented', price: 11.99, img: 'https://cdn.shopify.com/s/files/1/0683/0718/9987/files/1_9e9293af-9432-42e5-9836-9051b5092644.png?width=160' }); drawCart(); });
+  $('#openCart').addEventListener('click', () => open(true));
+  $('#closeCart').addEventListener('click', () => open(false));
+  $('#scrim').addEventListener('click', () => open(false));
+  addEventListener('keydown', e => { if (e.key === 'Escape') open(false); });
+  drawCart(); render();
+  // "Buy now" on a product card lands here with #buy: add one and open the cart
+  if (location.hash === '#buy') { choose(1); addBalm(); }
+  console.assert(+opts[2].dataset.p === Math.round(+PD.p * 300) / 100, 'three-pack math');
+
+  // Sticky buy bar: always on phones, after the main button scrolls away on desktop
+  const phone = matchMedia('(max-width:820px)');
+  new IntersectionObserver(([e]) => { const on = phone.matches || (!e.isIntersecting && e.boundingClientRect.top < 0); $('#sticky').classList.toggle('on', on); $('#sticky').setAttribute('aria-hidden', !on); }).observe($('#atc'));
+
+  // Reveals
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -6% 0px' });
+  $$('.rv').forEach(el => io.observe(el));
+
+  // The presentation can ask this page to jump to a section: postMessage({goto:'id'})
+  addEventListener('message', e => {
+    const id = e.data && e.data.goto; if (!id) return;
+    if (id === 'cart') { if (!cart.length) addBalm(); else open(true); return; }
+    open(false);
+    const el = document.getElementById(id); if (!el) return;
+    $$('.rv').forEach(r => r.classList.add('in'));
+    const hdr = document.querySelector('header').offsetHeight; // sticky header would cover the top of the section
+    scrollTo({ top: id === 'hero' ? 0 : el.getBoundingClientRect().top + scrollY - hdr - 8, behavior: 'smooth' });
+    document.querySelectorAll('.hl').forEach(x => x.classList.remove('hl')); el.classList.add('hl'); // stays on until the next reason is picked
+  });
+})();
+</script>
+<script src="motion.js?v=2"></script>
 </body>
 </html>

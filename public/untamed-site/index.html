@@ -114,6 +114,35 @@ header .btn{min-height:44px;padding:var(--s2) var(--s4);font-size:15px}
 .revs .stars{color:#f0c36b}
 .revs .grid3{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s4)}
 .q{margin:0;padding:var(--s5);border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.problem .eyebrow{margin-bottom:var(--s2)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:var(--s5);border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;max-width:860px}
+.vs div.c{padding:14px 18px;border-top:1px solid var(--line);font-size:15.5px}
+.vs .hd{font:700 18px 'Spectral';border-top:0!important;background:var(--cream)}
+.vs .hd.us{background:var(--ink);color:#fff}
+.vs .old{color:var(--muted)}
+.vs .old::before{content:"✕  ";color:#b04a2f;font-weight:800}
+.vs .new{font-weight:700;border-left:1px solid var(--line)}
+.vs .new::before{content:"✓  ";color:#2f6b3f;font-weight:800}
+.problem .rest{margin-top:var(--s4);font-size:16px}
+.vid{padding:var(--s8) 0 var(--s5)}
+.vid h2{font-size:clamp(28px,4vw,42px);margin:var(--s2) 0 var(--s5)}
+.clips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.clip{position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#d9cdb9}
+.clip img{width:100%;height:100%;object-fit:cover}
+.clip .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.clip .play i{width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--ink);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;padding-left:4px}
+.clip small{position:absolute;left:10px;right:10px;bottom:10px;color:#fff;font-weight:700;font-size:13px;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.vnote{margin-top:var(--s3);font-size:13.5px;color:var(--muted)}
+@media (max-width:700px){.clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.faq{padding:var(--s8) 0 0}
+.faq .wrap{max-width:780px}
+.faq h2{font-size:clamp(28px,4vw,42px);margin-bottom:var(--s4)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font:600 18px 'Spectral';list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Assistant';font-weight:800}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:8px}
 .q h3{font:700 15px/1.3 'Assistant',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);margin:0 0 var(--s3)}
 .revs .ask{margin:calc(var(--s4) * -1) 0 var(--s5);color:var(--cream);font-size:17px}
 .ctas2{display:flex;gap:var(--s3);justify-content:center;flex-wrap:wrap;margin-bottom:var(--s6)}
@@ -253,19 +282,16 @@ header#top nav a{display:inline!important}
 </div></section>
 
 <section class="problem" id="problem" aria-labelledby="probH"><div class="wrap">
+  <p class="eyebrow">Why it's different</p>
   <h2 id="probH">Most lotion starts with water.</h2>
   <p>Then come the thickeners, the fragrance and a label nobody can read. Our balms start with grass-fed tallow and keep the list short.</p>
-</div></section>
-
-<section class="jarsec" id="jarsec" aria-labelledby="jarH"><div class="wrap">
-  <p class="eyebrow">What's in the jars</p>
-  <h2 id="jarH">What every balm starts with</h2>
-  <ul class="ing">
-    <li>Grass-fed tallow<small>the base, not water</small></li>
-    <li>A short list<small>four ingredients in the Castor balm, seven in the Manuka balm</small></li>
-    <li>Glass jars<small>not plastic</small></li>
-    <li>Small batches<small>poured by hand in Soquel</small></li>
-  </ul>
+  <div class="vs">
+    <div class="c hd">Typical lotion</div><div class="c hd us">Untamed balms</div>
+    <div class="c old">Water is the first ingredient</div><div class="c new">Grass-fed tallow is the first ingredient</div>
+    <div class="c old">A long list you can't pronounce</div><div class="c new">A short list, all named on the jar</div>
+    <div class="c old">Synthetic fragrance</div><div class="c new">No synthetic fragrance</div>
+    <div class="c old">Made by the million</div><div class="c new">Made by hand in small batches in Soquel</div>
+  </div>
   <p class="rest"><a href="shop.html#tallow-balms">Compare the balms</a></p>
 </div></section>
 
@@ -286,6 +312,18 @@ header#top nav a{display:inline!important}
   <a class="more" href="shop.html">Shop all products</a>
 </div></section>
 
+<section class="vid" id="videos" aria-labelledby="vidH"><div class="wrap">
+  <p class="eyebrow">From the workshop</p>
+  <h2 id="vidH">Watch it get made</h2>
+  <div class="clips">
+    <a class="clip" href="https://www.instagram.com/organicsuntamed/"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_4708244d-0ce4-4a97-9c44-48c920cbf2ac.png?width=400" alt="" loading="lazy"><div class="play"><i>▶</i></div><small>How a batch is made</small></a>
+    <a class="clip" href="https://www.instagram.com/organicsuntamed/"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/3_3d3ecaac-8fc7-4561-a49c-cd41b6662837.png?width=400" alt="" loading="lazy" style="object-position:center 85%"><div class="play"><i>▶</i></div><small>Pouring day</small></a>
+    <a class="clip" href="https://www.instagram.com/organicsuntamed/"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_03f2e9dd-7d67-4302-8bf4-cc2406f447bc.png?width=400" alt="" loading="lazy"><div class="play"><i>▶</i></div><small>The full line</small></a>
+    <a class="clip" href="https://www.instagram.com/organicsuntamed/"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/7_0be99123-627d-4f4f-a23b-e2edc12d9186.png?width=400" alt="" loading="lazy"><div class="play"><i>▶</i></div><small>Customer clip from the shoot</small></a>
+  </div>
+  <p class="vnote">Mock-up note: your Instagram production videos and the new customer videos go in these four spots.</p>
+</div></section>
+
 <div class="story wrap" id="story">
   <div class="row">
     <div class="pic"><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Screenshot_2025-06-16_at_8.54.47_PM.png?width=900" alt="DiMarco reaching up to a highland cow on the ranch" loading="lazy" style="object-position:72% center"></div>
@@ -300,6 +338,14 @@ header#top nav a{display:inline!important}
     <div><p class="eyebrow">How it's made</p><h2>Small batches. Farms we know by name.</h2><p>The tallow comes from a regenerative family farm in Illinois. 100% grass-fed and grass-finished, with no grain finishing, no synthetic hormones and no antibiotics. Every jar is poured by hand in Soquel.</p></div>
   </div>
 </div>
+
+<section class="faq" id="faq" aria-labelledby="faqH"><div class="wrap">
+  <h2 id="faqH">Questions before you buy</h2>
+  <details><summary>Is there an unscented balm?</summary><p>Yes. The Pure Tallow Skin Balm is two ingredients, tallow and beeswax, with no essential oils.</p></details>
+  <details><summary>Where is it made?</summary><p>Every jar is poured by hand in small batches in Soquel, California. The tallow comes from a regenerative family farm in Illinois.</p></details>
+  <details><summary>How does shipping work?</summary><p>Free shipping on orders over $40.</p></details>
+  <details><summary>What if I don't like it?</summary><p>Full refund within 30 days, even if you've opened or used it. You usually won't need to send it back. Just reach out. Original shipping isn't refunded.</p></details>
+</div></section>
 
 <section class="end" id="end"><div class="wrap">
   <h2>See what small-batch feels like.</h2>
@@ -323,6 +369,6 @@ addEventListener('message', e => {
   document.querySelectorAll('.hl').forEach(x => x.classList.remove('hl')); el.classList.add('hl');
 });
 </script>
-<script src="motion.js"></script>
+<script src="motion.js?v=2"></script>
 </body>
 </html>

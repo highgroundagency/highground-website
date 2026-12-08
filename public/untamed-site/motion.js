@@ -29,3 +29,15 @@
   // safety: never leave anything hidden
   setTimeout(function () { els.forEach(function (e) { if (e.getBoundingClientRect().top < innerHeight) e.classList.add('in'); }); }, 1500);
 })();
+
+// Buy now on product cards: goes to the product page with one added and the cart open
+(() => {
+  const st = document.createElement('style');
+  st.textContent = '.buynow{display:inline-flex;align-self:flex-start;align-items:center;min-height:40px;margin-top:6px;padding:0 16px;border-radius:999px;background:#2b1e18;color:#fff !important;font:800 14px Assistant,sans-serif;letter-spacing:.02em;transition:background .25s}.buynow:hover{background:#4b403a}';
+  document.head.appendChild(st);
+  document.querySelectorAll('a.card, a.pcard').forEach(a => {
+    const b = document.createElement('span'); b.className = 'buynow'; b.setAttribute('role', 'button'); b.textContent = 'Buy now';
+    b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); location.href = a.getAttribute('href').split('#')[0] + '#buy'; });
+    a.appendChild(b);
+  });
+})();
