@@ -90,6 +90,8 @@ header nav a{text-decoration:none}
 .atc.light{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 .guar{display:flex;gap:10px;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--ink)}
 .guar svg{flex:none}
+.follow{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+.follow a{font-weight:700;color:var(--ink)}
 @media (max-width:820px){.buy{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:10px}.gal{position:static}.info{gap:10px}.slides img{aspect-ratio:1/1}.quote,.facts{display:none}.offerflag{padding:8px 12px;font-size:13px}.offerflag b{font-size:14px}body{padding-bottom:78px}header img{height:36px}}
 
 /* ---- Sections ---- */
@@ -155,7 +157,9 @@ section.s.paper{background:var(--paper)}
 .revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
 .rev{padding:20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
 .rev span{color:var(--gold);letter-spacing:2px}
-.rev h3{font-size:18px;margin:6px 0}
+.rev h3{font:800 13.5px/1.3 'Assistant',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.rev p{font:500 18px/1.4 'Spectral',Georgia,serif;color:var(--ink) !important;margin-top:6px}
+.science{margin-top:0 !important}
 .rev p{color:var(--muted);font-size:15.5px}
 .rev small{display:block;margin-top:10px;font-weight:700}
 .rev small em{font-style:normal;color:var(--green);font-weight:700;margin-left:6px}
@@ -250,7 +254,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   <div class="buy" id="hero">
     <div class="gal">
       <div class="slides" id="slides">
-        <figure><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_e60453f3-263a-4d73-8bfe-3f92689ca830.png?width=900" alt="Open jar of the balm held in a hand" width="900" height="900"><div class="offerflag"><span><b>2 jars ship free</b><small>Most popular · save 15%</small></span><span>★ 4.8</span></div></figure>
+        <figure><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_e60453f3-263a-4d73-8bfe-3f92689ca830.png?width=900" alt="Open jar of the balm held in a hand" width="900" height="900"><div class="offerflag"><span><b>2 jars ship free</b><small>Most popular · save 12%</small></span><span>★ 4.8</span></div></figure>
         <figure><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/Tallow-Manuka-Black-Seed-1080x1080.png?width=900" alt="The balm on the ranch" width="900" height="900" loading="lazy"></figure>
         <figure><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/2_b208fa6e-90bc-4bf0-9c7d-d1a04ce8c003.png?width=900" alt="The ingredients in the balm" width="900" height="900" loading="lazy"></figure>
         <figure><img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/8_f5701f0d-d623-46a9-aff7-3089e43dcd37.png?width=900" alt="Where the tallow comes from" width="900" height="900" loading="lazy"></figure>
@@ -261,11 +265,11 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
     </div>
 
     <div class="info">
-      <div class="stars"><span>★★★★★</span><a href="#reviews">4.8 from 16 reviews</a></div>
+      <div class="stars"><span>★★★★★</span><a href="#reviews">4.8 from 23 reviews</a></div>
       <h1>Dry, tired-looking skin? Feed it real ingredients.</h1>
       <p class="sub">A concentrated tallow balm for anyone done with watery lotions. Tallow, Manuka, Black Seed &amp; Frankincense · 2 oz</p>
-      <div class="quote" id="proof">“<b>It's the first time I've tried something that works.</b>” — Elizabeth H. ★★★★★</div>
-      <div class="price" id="price"><b id="priceNow">$39.08</b><s id="priceWas">$45.98</s><em id="save">You save $6.90</em></div>
+      <div class="quote" id="proof">“<b>Smells good, feels good.</b>” — Terry C. ★★★★★</div>
+      <div class="price" id="price"><b id="priceNow">$40.46</b><s id="priceWas">$45.98</s><em id="save">You save $5.52</em></div>
       <ul class="vals">
         <li>Grass-fed tallow, Manuka honey (355+ MGO), black seed oil, frankincense</li>
         <li>No water. No fillers. No added fragrance.</li>
@@ -274,12 +278,13 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
       <div class="facts"><div><b>2 oz</b>amber glass</div><div><b>7</b>ingredients</div><div><b>0</b>water</div><div><b>Soquel</b>made by hand</div></div>
       <div class="ladder" id="bundles" role="radiogroup" aria-label="How many jars">
         <button class="opt" role="radio" aria-checked="false" data-n="1" data-p="22.99" data-w="27.99"><span class="r"></span><span><b>Starter · 1 jar</b><small>Try it</small></span><span class="pr"><b>$22.99</b><s>$27.99</s></span></button>
-        <button class="opt on" role="radio" aria-checked="true" data-n="2" data-p="39.08" data-w="45.98"><span class="tag ship">Most popular · ships free</span><span class="r"></span><span><b>2 jars</b><small>$19.54 a jar · one for home, one for your bag</small></span><span class="pr"><b>$39.08</b><s>$45.98</s></span></button>
+        <button class="opt on" role="radio" aria-checked="true" data-n="2" data-p="40.46" data-w="45.98"><span class="tag ship">Most popular · ships free</span><span class="r"></span><span><b>2 jars</b><small>$20.23 a jar · one for home, one for your bag</small></span><span class="pr"><b>$40.46</b><s>$45.98</s></span></button>
         <button class="opt" role="radio" aria-checked="false" data-n="3" data-p="55.18" data-w="68.97"><span class="tag">Best value · ships free</span><span class="r"></span><span><b>3 jars</b><small>$18.39 a jar · keep one, gift two</small></span><span class="pr"><b>$55.18</b><s>$68.97</s></span></button>
       </div>
       <label class="subs"><input type="checkbox" id="sub"> <span>Subscribe &amp; Save <b>15%</b> on 1 jar · skip or cancel anytime</span></label>
-      <button class="atc" id="atc">Add to cart · <span id="atcPrice">$39.08</span></button>
+      <button class="atc" id="atc">Add to cart · <span id="atcPrice">$40.46</span></button>
       <p class="guar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Not in love with it? Full refund within 30 days.</p>
+      <p class="follow">Follow along: <a href="https://www.instagram.com/organicsuntamed/">Instagram</a> · <a href="https://www.tiktok.com/@untamedorganics">TikTok</a> · <a href="https://www.facebook.com/351597561378119">Facebook</a></p>
     </div>
   </div>
 </main>
@@ -297,7 +302,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
     <div class="c old">Plastic tube</div><div class="c new">Reusable amber glass jar</div>
   </div>
   <div class="inrev rv"><span>★★★★★</span><div><p>“Love the texture, the scent and is very hydrating.”</p><small>Wanda D. · verified buyer</small></div></div>
-  <div class="cta-inline rv"><button class="atc" data-atc="2">Add 2 jars · $39.08 · ships free</button></div>
+  <div class="cta-inline rv"><button class="atc" data-atc="2">Add 2 jars · $40.46 · ships free</button></div>
 </div></section>
 
 <section class="s" id="benefits"><div class="wrap">
@@ -343,23 +348,27 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
     <h2 class="rv">Raised on a ranch. Rebuilt my skincare from it.</h2>
     <blockquote class="rv">“College changed things fast. Packaged food, fluorescent lights, and product labels that read like chemistry exams. So I went back to what I knew.”</blockquote>
     <p class="rv"><cite>DiMarco Del Curto, founder</cite></p>
-    <div class="cta-inline rv"><button class="atc light" data-atc="2">Try the balm DiMarco makes · 2 for $39.08</button></div>
+    <div class="cta-inline rv"><button class="atc light" data-atc="2">Try the balm DiMarco makes · 2 for $40.46</button></div>
   </div>
 </div></section>
 
 <section class="s" id="reviews"><div class="wrap">
-  <p class="eyebrow rv">Reviews</p>
-  <div class="revhead rv"><span class="big">4.8</span><div><div style="color:var(--gold);letter-spacing:2px">★★★★★</div><small style="color:var(--muted)">16 reviews on this balm</small></div>
-    <div class="bars"><div><span>5★</span><i style="--w:81%"></i><span>13</span></div><div><span>4★</span><i style="--w:19%"></i><span>3</span></div><div><span>3★</span><i style="--w:0%"></i><span>0</span></div></div></div>
-  <div class="revs">
-    <div class="rev rv"><span>★★★★★</span><h3>“The first time I've tried something that works”</h3><p>It's soothing and refreshing and doesn't make me itch.</p><small>Elizabeth H.<em>Verified buyer</em></small></div>
-    <div class="rev rv"><span>★★★★★</span><h3>“Love the texture”</h3><p>Love the texture, the scent and is very hydrating.</p><small>Wanda D.<em>Verified buyer</em></small></div>
-    <div class="rev rv"><span>★★★★★</span><h3>“I bought a 2nd jar”</h3><p>It works!! is all I can say.</p><small>Craig B.<em>Verified buyer</em></small></div>
-  </div>
-  <div class="science">
+  <div class="science" id="why">
     <div class="rv"><b>Why tallow</b>Grass-fed tallow is made of the same kind of fats your skin already has, so it feels like skin, not a coating.</div>
     <div class="rv"><b>Why Manuka</b>355+ MGO Manuka honey is graded for quality. It isn't a generic honey.</div>
     <div class="rv"><b>Why no water</b>Water-based lotions need extra preservatives and fillers. Without water, every scoop is the good stuff.</div>
+  </div>
+  <p class="eyebrow rv" style="margin-top:44px">Reviews</p>
+  <h2 class="rv">Your questions, answered by buyers</h2>
+  <div class="revhead rv"><span class="big">4.8</span><div><div style="color:var(--gold);letter-spacing:2px">★★★★★</div><small style="color:var(--muted)">23 reviews on this balm</small></div>
+    <div class="bars"><div><span>5★</span><i style="--w:78%"></i><span>18</span></div><div><span>4★</span><i style="--w:22%"></i><span>5</span></div><div><span>3★</span><i style="--w:0%"></i><span>0</span></div></div></div>
+  <div class="revs">
+    <div class="rev rv"><h3>Does it smell good?</h3><span>★★★★★</span><p>“Smells good, feels good”</p><small>Terry C.<em>Verified buyer</em></small></div>
+    <div class="rev rv"><h3>How much do I need?</h3><span>★★★★★</span><p>“I have learned that the less you use the better!!! Literally use a tiny swipe for my whole face and neck”</p><small>Barbara A.<em>Verified buyer</em></small></div>
+    <div class="rev rv"><h3>How does it feel?</h3><span>★★★★★</span><p>“Love the texture, the scent and is very hydrating.”</p><small>Wanda D.<em>Verified buyer</em></small></div>
+    <div class="rev rv"><h3>How does it compare to other tallow balms?</h3><span>★★★★★</span><p>“I’ve tried a few brands and I like these the best.”</p><small>Verified buyer</small></div>
+    <div class="rev rv"><h3>What’s it like in the first few days?</h3><span>★★★★★</span><p>“I enjoy the smoothness of the skin balm and the fragrance is great.”</p><small>Edward G.<em>Verified buyer</em></small></div>
+    <div class="rev rv"><h3>Would I buy it again?</h3><span>★★★★★</span><p>“great product worth the wait excellent packaging! Will buy lots more!”</p><small>Leanne<em>Verified buyer</em></small></div>
   </div>
 </div></section>
 
@@ -379,7 +388,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   <details><summary>What's in it?</summary><p>Grass-fed, grass-finished beef tallow, organic jojoba oil, organic raw beeswax, organic black seed oil, Manuka honey (355+ MGO), organic frankincense essential oil, vitamin E.</p></details>
   <details><summary>Is it OK during pregnancy or for kids?</summary><p>It's a simple cosmetic balm, but check with your doctor first if you're pregnant or using it on a child, and patch test.</p></details>
   <details><summary>What if I don't like it?</summary><p>Full refund within 30 days, even if you've opened or used it. You usually won't need to send it back. Just reach out. Original shipping isn't refunded.</p></details>
-  <div class="final"><h2>Ready to feed your skin?</h2><button class="atc" data-atc="2">Add 2 jars · $39.08 · ships free</button><p class="g">Full refund within 30 days · Made by hand in Soquel, CA</p></div>
+  <div class="final"><h2>Ready to feed your skin?</h2><button class="atc" data-atc="2">Add 2 jars · $40.46 · ships free</button><p class="g">Full refund within 30 days · Made by hand in Soquel, CA</p></div>
 </div></section>
 
 <footer id="foot">
@@ -389,7 +398,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
 
 <div class="sticky" id="sticky" aria-hidden="true">
   <img src="https://cdn.shopify.com/s/files/1/0683/0718/9987/files/4_e60453f3-263a-4d73-8bfe-3f92689ca830.png?width=120" alt="">
-  <div><b>Tallow + Manuka Balm</b><small>★ 4.8 · <span id="stickyPrice">2 jars · $39.08 · ships free</span></small></div>
+  <div><b>Tallow + Manuka Balm</b><small>★ 4.8 · <span id="stickyPrice">2 jars · $40.46 · ships free</span></small></div>
   <button class="atc" data-atc="sel">Add to cart</button>
 </div>
 
@@ -399,7 +408,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   <div class="ship"><p id="shipMsg">You unlocked free shipping</p><div class="track"><i id="shipFill"></i></div></div>
   <div id="lines"></div>
   <div class="upsell"><span>Add a <b>Tallow Lip Balm 4-pack</b> for $11.99</span><button id="addLip">Add</button></div>
-  <div class="drev">★★★★★ “<b>It works!! is all I can say.</b>” — Craig B.</div>
+  <div class="drev">★★★★★ “<b>Great Stuff! My skin loves it!</b>” — Joe H.</div>
   <div class="foot"><div class="row"><span>Total</span><span id="total">$0.00</span></div><a class="atc" href="#" onclick="this.textContent='Mock-up: checkout isn\'t hooked up yet';return false">Checkout securely</a><p class="g">Full refund within 30 days · Concept: checkout opens his live store.</p></div>
 </aside>
 
@@ -407,7 +416,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
 (() => {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const money = n => '$' + n.toFixed(2);
-  const FREE = 39; // proposed: free shipping from $39 so the 2-pack ships free (today it's $40)
+  const FREE = 40; // his free-shipping line; the 2-pack at 12% off ($40.46) clears it
 
   // Gallery: swipe, dots, desktop thumbnails
   const slides = $('#slides'), dots = $$('#dots span'), imgs = $$('#slides img');
@@ -417,7 +426,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   slides.addEventListener('scroll', () => { const i = Math.round(slides.scrollLeft / slides.clientWidth); dots.forEach((d, j) => d.classList.toggle('on', i === j)); thumbs.forEach((d, j) => d.classList.toggle('on', i === j)); }, { passive: true });
 
   // Bundle ladder; the middle option is pre-selected
-  let pick = { n: 2, p: 39.08, w: 45.98 };
+  let pick = { n: 2, p: 40.46, w: 45.98 };
   const opts = $$('.opt');
   function render() {
     const sub = $('#sub').checked && pick.n === 1;
@@ -462,7 +471,7 @@ footer#foot .soc a{display:inline-flex;padding:9px 14px;border-radius:999px;back
   $('#scrim').addEventListener('click', () => open(false));
   addEventListener('keydown', e => { if (e.key === 'Escape') open(false); });
   drawCart(); render();
-  console.assert(money(45.98 - 39.08) === '$6.90', 'savings math');
+  console.assert(money(45.98 - 40.46) === '$5.52', 'savings math');
 
   // Sticky buy bar: always on phones, after the main button scrolls away on desktop
   const phone = matchMedia('(max-width:820px)');
