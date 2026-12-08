@@ -41,3 +41,12 @@
     a.appendChild(b);
   });
 })();
+
+// Visitors from an ad (Meta adds fbclid; our ad links carry utm_source; ?ad=1 previews it): hide the menu so the page is all product
+(() => {
+  const q = new URLSearchParams(location.search);
+  if (!(q.has('fbclid') || q.has('utm_source') || q.has('ad')) || !document.querySelector('#atc')) return;
+  const st = document.createElement('style');
+  st.textContent = 'header#top nav{display:none !important}header#top{padding-top:4px;padding-bottom:4px}header#top img{height:36px}';
+  document.head.appendChild(st);
+})();
