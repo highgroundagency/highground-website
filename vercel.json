@@ -49,6 +49,18 @@
       "destination": "https://hga-lead-boards.vercel.app/hga/:path+"
     },
     {
+      "source": "/colleen",
+      "destination": "https://hga-lead-boards.vercel.app/colleen/"
+    },
+    {
+      "source": "/colleen/",
+      "destination": "https://hga-lead-boards.vercel.app/colleen/"
+    },
+    {
+      "source": "/colleen/:path+",
+      "destination": "https://hga-lead-boards.vercel.app/colleen/:path+"
+    },
+    {
       "source": "/intake",
       "destination": "https://hga-lead-boards.vercel.app/intake/"
     },
