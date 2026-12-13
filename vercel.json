@@ -73,6 +73,18 @@
       "destination": "https://hga-lead-boards.vercel.app/intake/:path+"
     },
     {
+      "source": "/sign",
+      "destination": "https://hga-lead-boards.vercel.app/sign/"
+    },
+    {
+      "source": "/sign/",
+      "destination": "https://hga-lead-boards.vercel.app/sign/"
+    },
+    {
+      "source": "/sign/:path+",
+      "destination": "https://hga-lead-boards.vercel.app/sign/:path+"
+    },
+    {
       "source": "/boards",
       "destination": "https://hga-lead-boards.vercel.app/boards/"
     },
